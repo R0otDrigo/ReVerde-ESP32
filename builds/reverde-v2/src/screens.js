@@ -139,15 +139,18 @@ function toast(ctx, msg, a, y = 1330) {
 }
 
 // ---------- brand mark: rounded tile, leaf drawn with contour lines, yellow sensor dot ----------
+// Technovita icon, traced from assets/technovita-icon.svg (120×120 viewBox) on a white tile.
+const ICON = [['M24 98C18 60 46 24 100 18C98 66 66 96 24 98Z', 7], ['M24 98L13 109', 7], ['M31 91L86 32', 5], ['M38.7 82.7L31.4 75.9V69.5', 4], ['M47.4 73.4L55 80.5H60', 4], ['M61.9 57.9L54.6 51.1V45', 4], ['M76.4 42.4L83.7 49.2V53', 4]];
+const DOTS = [[31.4, 65.5, 4.2], [64.2, 80.5, 4.2], [54.6, 41, 4.2], [83.7, 57, 4.2], [88.5, 29.5, 4.6]];
 export function drawLogo(ctx, x, y, s) {
   ctx.save(); ctx.translate(x, y); ctx.scale(s / 100, s / 100);
-  fillRR(ctx, 0, 0, 100, 100, 26, C.green);
-  ctx.beginPath(); ctx.moveTo(26, 78); ctx.bezierCurveTo(22, 44, 46, 22, 80, 20); ctx.bezierCurveTo(82, 56, 60, 80, 26, 78); ctx.fillStyle = '#F4F6F2'; ctx.fill();
-  ctx.save(); ctx.clip(); ctx.strokeStyle = C.green; ctx.lineWidth = 2.6;
-  for (let k = 0; k < 5; k++) { ctx.beginPath(); ctx.ellipse(60, 44, 8 + k * 9, 5 + k * 7, -0.7, 0, Math.PI * 2); ctx.stroke(); }
-  ctx.restore();
-  ctx.beginPath(); ctx.moveTo(26, 78); ctx.quadraticCurveTo(46, 58, 70, 30); ctx.strokeStyle = C.green; ctx.lineWidth = 3.4; ctx.lineCap = 'round'; ctx.stroke();
-  ctx.beginPath(); ctx.arc(60, 44, 6.5, 0, Math.PI * 2); ctx.fillStyle = C.acc; ctx.fill();
+  fillRR(ctx, 0, 0, 100, 100, 26, '#fff');
+  ctx.translate(12, 12); ctx.scale(76 / 120, 76 / 120);
+  const g = ctx.createLinearGradient(18, 104, 102, 16); g.addColorStop(0, '#2E9E5B'); g.addColorStop(1, '#8BE36A');
+  ctx.strokeStyle = g; ctx.lineCap = ctx.lineJoin = 'round';
+  ICON.forEach(([d, w], k) => { const p = new Path2D(d); if (!k) { ctx.fillStyle = 'rgba(46,158,91,.12)'; ctx.fill(p); } ctx.lineWidth = w; ctx.stroke(p); });
+  ctx.lineWidth = 3.5; ctx.fillStyle = '#fff';
+  DOTS.forEach(([cx, cy, r]) => { ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill(); ctx.stroke(); });
   ctx.restore();
 }
 function sSplash(ctx, s) {

@@ -85,7 +85,7 @@ const logoTile = (() => {
   const c = document.createElement('canvas'); c.width = c.height = 512; drawLogo(c.getContext('2d'), 0, 0, 512);
   const t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 16;
   const g = new THREE.Group();
-  const base = new THREE.Mesh(new RoundedBoxGeometry(1, 1, 0.16, 6, 0.08), new THREE.MeshStandardMaterial({ color: 0x2E7D52, roughness: 0.45 }));
+  const base = new THREE.Mesh(new RoundedBoxGeometry(1, 1, 0.16, 6, 0.08), new THREE.MeshStandardMaterial({ color: 0xF4F7F2, roughness: 0.35 }));
   const face = new THREE.Mesh(new THREE.PlaneGeometry(0.985, 0.985), new THREE.MeshStandardMaterial({ map: t, transparent: true, roughness: 0.4 })); face.position.z = 0.081;
   g.add(base, face); studio.add(g); return g;
 })();
