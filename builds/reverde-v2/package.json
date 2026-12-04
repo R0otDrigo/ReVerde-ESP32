@@ -1,0 +1,18 @@
+{
+  "name": "reverde-v2",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "tex": "node tools/tex.mjs",
+    "build": "esbuild src/main.js --bundle --format=iife --minify --outfile=app.js",
+    "serve": "node ../../../../.claude/plugins/cache/nateherk/nateherk-design/0.3.1/skills/scroll-craft/scripts/serve.mjs --root . --port 4600"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "playwright-core": "^1.65.2"
+  }
+}

@@ -1,0 +1,12 @@
+Créditos y licencias · ReVerde Amazonía (presentación)
+
+Texturas (CC0, Poly Haven, https://polyhaven.com/license):
+  red_laterite_soil_stones · coast_sand_01 · forest_leaves_04 · bark_brown_02
+  Autores según Poly Haven. Reducidas a 512 px e incrustadas en app.js (tools/tex.mjs).
+
+Modelos 3D: todos procedurales, hechos en este proyecto (árboles, chacra, dispositivo, celular). Sin logos de marcas.
+Vista aérea del cierre: procedural (no es una imagen satelital real).
+
+Bibliotecas:
+  three.js (MIT) · GSAP (licencia estándar "no charge" de GreenSock/Webflow)
+Fuentes: Space Grotesk e Inter (SIL Open Font License 1.1), vía @fontsource.
