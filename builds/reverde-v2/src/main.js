@@ -98,7 +98,7 @@ const DEF = {
   zoneVis: 0, lift: 0, spin: 0, contour: 0, fill: 0, focus: 0, focusX: 0, focusZ: 0, focusR: 0.9,
   bag: 0, tiles: 0,
   phX: 2.3, phY: -0.1, phS: 0, phRY: -0.28, phOn: 1, scr: 0,
-  dvX: 0.4, dvY: 0, dvS: 0, dvRY: -0.4, asm: device.count, leds: 0, ledOnly: -1, press: 0, ghost: 0, dvWorld: 0, dvIns: 0,
+  dvX: 0.4, dvY: 0, dvS: 0, dvRY: -0.4, asm: device.count, exp: 0, expL: 0, leds: 0, ledOnly: -1, press: 0, ghost: 0, dvWorld: 0, dvIns: 0,
   logo: 0, logoX: 0, logoY: 0, logoS: 1, logoR: 0,
   bt: 0, data: 0, impact: 0, pulses: 0, beep: 0, labels: 0,
 };
@@ -132,13 +132,15 @@ const SCENES = [
     at(tl, 3.0, { pools: 1 }, 4.5, 'power1.inOut');
     at(tl, 1.2, { az: -0.05 }, 20, 'none');
   }],
-  ['kit', 'El kit', 30, { world: 0, dvS: 1.2, dvX: 1.1, dvY: 1.1, asm: 0, dvRY: -0.5 }, (tl) => {
+  ['kit', 'El dispositivo', 30, { world: 0, dvS: 1.2, dvX: 1.1, dvY: 1.1, asm: 0, dvRY: -0.5 }, (tl) => {
     tl.set(ST, { asm: 0, leds: 0 }, 1.0);
-    at(tl, 1.2, { asm: device.count, labels: 1 }, 24, 'none');
-    at(tl, 1.2, { dvRY: -0.25 }, 25, 'sine.inOut');
-    at(tl, 25.4, { labels: 0 }, 0.4);
-    at(tl, 25.8, { leds: 3 }, 1.6, 'none');
-    at(tl, 27.6, { pulses: 1 }, 1.2, 'power1.out');
+    at(tl, 1.2, { asm: device.count, labels: 1 }, 17, 'none');
+    at(tl, 1.2, { dvRY: -0.25 }, 18, 'sine.inOut');
+    at(tl, 18.4, { labels: 0 }, 0.4);
+    at(tl, 18.6, { leds: 3 }, 1.2, 'none');
+    // closing exploded view: every part pulled out along its own axis, all labelled at once
+    at(tl, 20.4, { exp: 1, dvS: 0.85, dvX: -1.3, dvRY: -0.08 }, 1.8, 'power2.inOut');
+    at(tl, 22.0, { expL: 1 }, 0.6);
   }],
   ['conectar', 'Conectar', 14, { world: 0, dvS: 0.8, dvX: -0.6, dvY: 0.85, dvRY: 0.35, phS: 1.75, phX: 2.2, phRY: -0.3, leds: 3, ledOnly: 2 }, (tl) => {
     screen(tl, 0, 'connect');
@@ -180,7 +182,7 @@ const SCENES = [
     at(tl, 12.4, { zoneVis: 0.15 }, 1);
     at(tl, 0, { az: 0.15 }, 16, 'none');
   }],
-  ['hacer', 'Qué hacer', 22, { zoneVis: 1, focus: 1, focusX: FOCUS_RED[0], focusZ: FOCUS_RED[1], focusR: 1.0, az: 0.45, el: 0.8, dist: 25, tx: FOCUS_RED[0] * 0.4, tz: FOCUS_RED[1] * 0.4, phS: 1.5, phX: 2.35, phY: -0.4 }, (tl) => {
+  ['hacer', 'Recomendaciones', 22, { zoneVis: 1, focus: 1, focusX: FOCUS_RED[0], focusZ: FOCUS_RED[1], focusR: 1.0, az: 0.45, el: 0.8, dist: 25, tx: FOCUS_RED[0] * 0.4, tz: FOCUS_RED[1] * 0.4, phS: 1.5, phX: 2.35, phY: -0.4 }, (tl) => {
     screen(tl, 0, 'todo');
     at(tl, 0.4, { scr: 0.41 }, 7.4, 'none');
     at(tl, 7.8, { scr: 0.67 }, 5.2, 'none');
@@ -194,7 +196,7 @@ const SCENES = [
     at(tl, 5.4, { scr: 0.62 }, 4, 'none');
     at(tl, 9.6, { scr: 1 }, 5, 'none');
   }],
-  ['tiempo', 'El tiempo pasa', 18, { zoneVis: 1, az: -0.5, el: 0.62, dist: 24, phS: 1.5, phX: 2.35, phY: -0.4, fall: 1, pools: 1 }, (tl) => {
+  ['tiempo', 'Seguimiento', 18, { zoneVis: 1, az: -0.5, el: 0.62, dist: 24, phS: 1.5, phX: 2.35, phY: -0.4, fall: 1, pools: 1 }, (tl) => {
     screen(tl, 0, 'time');
     at(tl, 0.6, { scr: 0.55 }, 8, 'none');
     at(tl, 1.4, { heal: 1, grow: 1, water: 1 }, 10, 'power1.inOut');
@@ -206,9 +208,9 @@ const SCENES = [
   ['negocio', 'Negocio', 12, PITCH, (tl) => at(tl, 0, { spinW: 0.45 }, 12, 'none')],
   ['costos', 'Costos', 10, PITCH, (tl) => at(tl, 0, { spinW: 0.4 }, 10, 'none')],
   ['impacto', 'Impacto', 12, Object.assign({}, PITCH, { zoneVis: 0.35 }), (tl) => at(tl, 0, { spinW: 0.4 }, 12, 'none')],
-  ['evidencia', 'Evidencia', 18, PITCH, (tl) => at(tl, 0, { spinW: 0.4 }, 18, 'none')],
+  ['evidencia', 'Validación', 18, PITCH, (tl) => at(tl, 0, { spinW: 0.4 }, 18, 'none')],
   ['equipo', 'Equipo', 24, PITCH, (tl) => at(tl, 0, { spinW: 0.6 }, 24, 'none')],
-  ['cierre', 'Próximos pasos', 22, Object.assign({}, PITCH, { shift: 0.27 }), (tl) => {
+  ['cierre', 'Próximo paso', 22, Object.assign({}, PITCH, { shift: 0.27 }), (tl) => {
     tl.call(makeTiles, null, 1.15);
     tl.call(() => document.body.classList.add('joining'), null, 4.2);
     at(tl, 4.2, { shift: 0, el: 0.95, dist: 58, az: 0.15, tx: 0, tz: 0, ty: -1, spinW: 0.2 }, 4.5, 'power2.inOut');
@@ -331,6 +333,9 @@ addEventListener('resize', resize); resize();
 // ---------------------------------------------------------------- frame
 const V = new THREE.Vector3(), V2 = new THREE.Vector3();
 const toScreen = (v, c) => { V2.copy(v).project(c); return [(V2.x * 0.5 + 0.5) * W, (-V2.y * 0.5 + 0.5) * H, V2.z]; };
+// short labels for the closing exploded view (one per main component)
+const EXPL = { esp32: 'Placa ESP32', gps: 'GPS', battery: 'Batería', soil: 'Sensor de suelo', loadcell: 'Mango con celda de carga', color: 'Sensor de color', front: 'Luces, botón y panel solar' };
+const VC = new THREE.Vector3();
 const labelEls = device.parts.map((p) => { if (!p.label) return null; const d = document.createElement('div'); d.className = 'plabel'; d.textContent = p.label; $('#labels').append(d); return d; });
 const zoneLabels = ['Atender ya', 'Mejorando', 'Recuperado'].map((t, k) => { const d = document.createElement('div'); d.className = 'zlabel z' + k; d.textContent = t; $('#labels').append(d); return d; });
 let lastScr = '', fontsReady = false, fxDirty = false;
@@ -370,7 +375,8 @@ function frame() {
     if (dr.parent !== studio) studio.add(dr);
     const s = ST.dvS * (mobile ? 1.05 : 1);
     dr.visible = s > 0.01; dr.scale.setScalar(Math.max(0.001, s));
-    dr.position.set(ST.dvX * (mobile ? 1.0 : 1), ST.dvY * (mobile ? 0.75 : 1) + Math.sin(t * 0.9) * 0.05, 0); dr.rotation.set(0.06 + Math.sin(t * 0.5) * 0.02, ST.dvRY + Math.sin(t * 0.4) * 0.05, 0);
+    dr.position.set(ST.dvX * (mobile ? 1 - ST.exp * 1.2 : 1),   // phones keep the exploded view centred
+     ST.dvY * (mobile ? 0.75 : 1) + Math.sin(t * 0.9) * 0.05, 0); dr.rotation.set(0.06 + Math.sin(t * 0.5) * 0.02, ST.dvRY + Math.sin(t * 0.4) * 0.05, 0);
   }
   device.update(ST);
 
@@ -397,11 +403,18 @@ function frame() {
 // labels and 2D effects
 function drawOverlay(t) {
   // part labels during assembly
+  const cx = cur === 2 && ST.expL > 0 ? toScreen(device.dev.getWorldPosition(VC), scam)[0] : 0;
   labelEls.forEach((el, i) => {
     if (!el) return;
-    const a = cur === 2 ? ST.labels * Math.max(0, Math.min(1, (ST.asm - i + 0.02) / 0.08, (i + 0.7 - ST.asm) / 0.12)) : 0;
+    const p = device.parts[i], ex = cur === 2 && ST.expL > 0 && EXPL[p.name];
+    const a = cur === 2 ? Math.max(ST.labels * Math.max(0, Math.min(1, (ST.asm - i + 0.02) / 0.08, (i + 0.7 - ST.asm) / 0.12)), ex ? ST.expL : 0) : 0;
     el.style.opacity = a.toFixed(2);
-    if (a > 0) { const [x, y] = toScreen(device.partPos(i), scam); el.style.transform = `translate(${x | 0}px, ${y | 0}px)`; }
+    const txt = ex || p.label; if (el.textContent !== txt) el.textContent = txt;
+    if (a > 0) {
+      const [x, y] = toScreen(device.partPos(i), scam), left = ex && (x < cx || x + 30 + el.offsetWidth > W - 16) && x - 30 - el.offsetWidth > 16;   // flip when it would run off the right edge
+      el.className = 'plabel' + (ex ? ' ex' + (left ? ' l' : '') : '');
+      el.style.transform = ex ? `translate(${(x + (left ? -22 : 22)) | 0}px, ${(y - 15) | 0}px)` + (left ? ' translateX(-100%)' : '') : `translate(${x | 0}px, ${y | 0}px)`;
+    }
   });
   zoneLabels.forEach((el, k) => {
     const a = ST.labels * Math.min(1, ST.lift * 2) * (cur === 4 ? 1 : 0);

@@ -6,12 +6,13 @@ const b = await chromium.launch({ executablePath: process.env.HOME + '/.cache/ms
 const p = await (await b.newContext({ viewport: { width: W, height: H } })).newPage(); const errs = [];
 p.on('pageerror', (e) => errs.push(e.message)); p.on('console', (m) => m.type() === 'error' && errs.push(m.text()));
 await p.goto(new URL('../index.html', import.meta.url).href);
-await p.waitForFunction(() => window.reverde && window.reverde.tl, null, { timeout: 60000 });
+if (process.env.CLEAN) await p.addStyleTag({ content: '.bar{display:none!important}' });
+await p.waitForFunction(() => window.reverde && window.reverde.tl, null, { timeout: 240000 });
 for (const a of process.argv.slice(3)) {
   const [id, sec] = a.split(':');
   await p.evaluate(([id, sec]) => { const r = window.reverde; r.goTo(r.SCENES.findIndex((s) => s.id === id)); r.tl.seek(+sec, false); r.tl.pause(); }, [id, sec]);
   await p.waitForTimeout(+(process.env.SETTLE || 3500));
-  await p.screenshot({ path: new URL(`v/${id}-${sec}-${W}.png`, import.meta.url).pathname.replaceAll("%20", " ") });
+  await p.screenshot({ path: new URL((process.env.OUT || "v") + `/${id}-${sec}-${W}.png`, import.meta.url).pathname.replaceAll("%20", " ") });
 }
 console.log(W, 'errors:', errs.length ? errs : 'none', 'total s:', await p.evaluate(() => window.reverde.SCENES.reduce((s, x) => s + x.sec, 0)));
 await b.close();

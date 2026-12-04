@@ -134,7 +134,7 @@ export function buildDevice() {
   const plate = box(BW - 0.12, BH - 0.14, 0.03, std(0x2a2d2e, 0.6)); plate.position.z = -0.02;
   add('plate', 'Base interna', plate, [0, 0, -1.4]);
   const e = esp32(); at(e, 0.02, 0.2, 0.02, Math.PI / 2, 0, 0);
-  add('esp32', 'Placa ESP32 · Bluetooth', e, [2.2, 0.6, 0.6], [0.3, -0.8, 0.2]);
+  add('esp32', 'Placa ESP32 · Bluetooth', e, [1.0, -2.1, 0.6], [0.3, -0.8, 0.2]);
   const bs = [[-0.11, 0.42], [0.15, -0.02]].map(([x, y], k) => { const s = screw(0.07); at(s, x, y, 0.06, Math.PI / 2, 0, 0); return add('bscrew' + k, k ? null : 'Tornillos de la placa', s, [0, 0, 0.7], [0, 0, 0], { screw: true }); });
   const g = gps(); at(g, -0.24, 0.48, 0.02, Math.PI / 2, 0, 0);
   add('gps', 'GPS con antena cerámica', g, [-2.2, 0.9, 0.4], [0.2, 0.7, 0]);
@@ -145,15 +145,15 @@ export function buildDevice() {
   const hx = hx711(); at(hx, -0.2, -0.13, 0.02, Math.PI / 2, 0, 0);
   add('hx711', 'Amplificador de la celda', hx, [-2.3, 0.1, 0.5], [0.2, 0.6, 0]);
   const bz = buzzer(); at(bz, 0.3, 0.14, 0.04);
-  add('buzzer', 'Zumbador', bz, [2.1, -0.9, 0.3]);
+  add('buzzer', 'Zumbador', bz, [0.2, -3.0, 0.3]);
   const lc = loadCell(); lc.position.set(0, 1.04, 0);
   add('loadcell', 'Celda de carga en el mango', lc, [0, 2.0, 0.6], [0, 0.4, 0]);
   const ss = soilSensor(); ss.position.y = -0.95;
   add('soil', 'Sensor de suelo (humedad, pH, conductividad)', ss, [-1.9, -1.4, 0.3], [0, 0, 0.25]);
   const nd = needle(); nd.position.y = -1.05;
-  add('needle', 'Aguja de acero inoxidable', nd, [1.6, -1.2, 0.2], [0, 0, -0.2]);
+  add('needle', 'Aguja de acero inoxidable', nd, [3.4, -1.4, 0.2], [0, 0, -0.2]);
   const cs = colorSensor(); at(cs, 0, -2.67, 0, 0, 0, 0); cs.scale.setScalar(0.65);
-  add('color', 'Sensor de color en la punta', cs, [1.4, -0.4, 0.6], [0.6, 0, 0]);
+  add('color', 'Sensor de color en la punta', cs, [3.4, -0.9, 0.6], [0.6, 0, 0]);
   // cables appear once both ends are in place
   const cable = (pts, col, after) => { const c = new THREE.CatmullRomCurve3(pts.map((p) => new THREE.Vector3(...p))); const geo = new THREE.TubeGeometry(c, 64, 0.012, 8, false); const m = new THREE.Mesh(geo, std(col, 0.5)); m.castShadow = true; geo.setDrawRange(0, 0); dev.add(m); return { m, geo, after, total: geo.index.count }; };
   const cables = [
@@ -174,7 +174,7 @@ export function buildDevice() {
   const sp = solar(); sp.position.set(0, 0.42, BD / 4 + 0.008); front.add(sp);
   const lbl = canvasTex(256, 64, (g2, w, h) => { g2.fillStyle = '#E8C547'; g2.font = '600 34px Inter, sans-serif'; g2.textAlign = 'center'; g2.fillText('MEDIR', w / 2, 44); });
   const lp = new THREE.Mesh(new THREE.PlaneGeometry(0.26, 0.065), new THREE.MeshBasicMaterial({ map: lbl, transparent: true })); lp.position.set(0, -0.62, BD / 4 + 0.002); front.add(lp);
-  add('front', 'Carcasa frontal: luces, botón y panel solar', front, [2.4, 0.3, 0.9], [0, -0.7, 0]);
+  add('front', 'Carcasa frontal: luces, botón y panel solar', front, [3.0, 0.5, 0.9], [0, -0.7, 0]);
   const fs = [[-0.36, 0.64], [0.36, 0.64], [-0.36, -0.64], [0.36, -0.64]].map(([x, y], k) => { const s = screw(0.1); at(s, x, y, BD / 2 - 0.035, Math.PI / 2, 0, 0); return add('fscrew' + k, k ? null : 'Tornillos de la carcasa', s, [0, 0, 0.8], [0, 0, 0], { screw: true }); });
   // the handle shell, cream and ergonomic, closes over the load cell
   const handle = grp();
@@ -205,9 +205,10 @@ export function buildDevice() {
         Q.slerpQuaternions(Q1, Q0, b); Q.multiply(Q2.setFromAxisAngle(UP, (1 - b) * (a * 1.2 - 0.6)));
       }
       o.quaternion.copy(Q);
+      if (st.exp > 0 && raw >= 1) o.position.copy(p.home.p).addScaledVector(p.away, st.exp * 0.55);   // exploded view of the assembled device
       o.visible = st.asm > i - 0.999 || st.ghost > 0.5;   // boolean: three.js only hides on === false
     });
-    cables.forEach((c) => { const k = parts.findIndex((p) => p.name === c.after); const t = Math.min(1, Math.max(0, (st.asm - k - 0.6) / 0.8)); c.geo.setDrawRange(0, Math.floor(c.total * t / 3) * 3); c.m.visible = t > 0; });
+    cables.forEach((c) => { const k = parts.findIndex((p) => p.name === c.after); const t = Math.min(1, Math.max(0, (st.asm - k - 0.6) / 0.8)); c.geo.setDrawRange(0, Math.floor(c.total * t / 3) * 3); c.m.visible = t > 0 && !(st.exp > 0.05); });
     leds.forEach((m, k) => { const on = Math.min(1, Math.max(0, st.leds - k)); m.emissiveIntensity = on * (st.ledOnly < 0 || st.ledOnly === k ? 2.2 : 0); });
     btn.position.z = BD / 4 + 0.02 - st.press * 0.025;
   }

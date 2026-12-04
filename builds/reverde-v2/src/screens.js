@@ -159,7 +159,7 @@ function sSplash(ctx, s) {
   drawLogo(ctx, SW / 2 - 130, 560, 260);
   ctx.save(); ctx.globalAlpha = a;
   text(ctx, 'ReVerde', SW / 2, 960, D(700, 76), C.ink, 'center');
-  text(ctx, 'Tu chacra, de rojo a verde', SW / 2, 1030, F(500, 32), C.soft, 'center');
+  text(ctx, 'Tu terreno, de rojo a verde', SW / 2, 1030, F(500, 32), C.soft, 'center');
   ctx.restore();
 }
 

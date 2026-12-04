@@ -12,7 +12,7 @@ Abrir: doble clic en `index.html` (funciona sin internet; mejor en Chrome o Edge
 ## Qué completar
 - Logos: los cuatro SVG de `assets/` (`novita-logo.svg`, `novita-logo-dark.svg`, `technovita-icon.svg`, `technovita-logo-tagline.svg`) son provisionales. Reemplázalos por los archivos reales con el mismo nombre.
 - Contacto: llena `const CONTACTO = ''` al inicio de `src/main.js` y ejecuta `npm run build`. Si queda vacío, no se muestra.
-- Comunidad del piloto Chacra Semilla: por confirmar.
+- Piloto Terreno Semilla: falta la familia que se sume.
 - Las notas del presentador (tecla N) están en los `<template class="note">` de cada escena y dicen quién habla.
 
 ## Editar el 3D

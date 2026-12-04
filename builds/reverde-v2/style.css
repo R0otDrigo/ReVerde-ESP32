@@ -19,6 +19,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 #labels { position: fixed; inset: 0; pointer-events: none; }
 .plabel, .zlabel { position: absolute; left: 0; top: 0; white-space: nowrap; will-change: transform, opacity; opacity: 0; font: 600 13px/1 var(--text); color: var(--ink); }
 .plabel { margin: 70px 0 0 -60px; font-size: 16px; padding: 7px 12px 7px 12px; border-left: 2px solid var(--green); background: rgba(255,255,255,.85); border-radius: 0 6px 6px 0; }
+.plabel.ex { margin: 0; font-size: 17px; } .plabel.ex::before { display: none; }
+.plabel.ex.l { border-left: 0; border-right: 2px solid var(--green); border-radius: 6px 0 0 6px; }
 .plabel::before { content: ""; position: absolute; left: -16px; bottom: -8px; width: 8px; height: 8px; border-radius: 50%; background: var(--green); }
 .zlabel { margin: -16px 0 0 -40px; padding: 7px 12px; border-radius: 999px; background: #fff; box-shadow: 0 2px 10px rgba(15,42,34,.12); }
 .zlabel::before { content: ""; display: inline-block; width: 9px; height: 9px; border-radius: 50%; margin-right: 7px; }
@@ -120,7 +122,8 @@ body.joining .copy { opacity: 0; transition: opacity .8s ease; }
 .finale.on .finale-logo { opacity: 1; }
 .finale-line { margin: 0; font: 700 clamp(40px, 6vw, 96px)/1.05 var(--display); letter-spacing: -0.03em; text-wrap: balance; opacity: 0; transform: translateY(18px); transition: opacity .9s ease .6s, transform 1s cubic-bezier(.2,.7,.2,1) .6s; }
 .finale-by { margin: 34px 0 0; font-size: clamp(17px, 1.5vw, 22px); color: rgba(255,255,255,.86); opacity: 0; transition: opacity .8s ease 1.4s; }
-.finale.on .finale-line { opacity: 1; transform: none; } .finale.on .finale-by { opacity: 1; }
+.finale-ask { margin: 26px 0 0; font: 500 clamp(18px, 1.8vw, 28px)/1.35 var(--text); color: #fff; opacity: 0; transition: opacity .8s ease 1s; }
+.finale.on .finale-line { opacity: 1; transform: none; } .finale.on .finale-by, .finale.on .finale-ask { opacity: 1; }
 body.green .bar-label, body.green .ctrls button { color: #fff; } body.green .ctrls button { background: transparent; border-color: rgba(255,255,255,.4); } body.green .ctrls #play { background: var(--acc); color: var(--ink); }
 body.green .top body.green .bar-label, body.green .ctrls button { color: #fff; } body.green .ctrls button { background: transparent; border-color: rgba(255,255,255,.4); } body.green .ctrls #play { background: var(--acc); color: var(--ink); }
 .notes .who { font: 700 15px/1.2 var(--text); color: var(--green); margin: 4px 0 8px; }
@@ -153,6 +156,7 @@ h2.pilot { font-size: clamp(30px, 3.2vw, 46px); }
   .team { grid-template-columns: 1fr; gap: 10px; }
   .finale-logo { height: 70px; margin-bottom: 28px; padding: 6px 12px; } .finale-line { font-size: 34px; }
   .layers { display: none; }
+  .plabel.ex { font-size: 11px; padding: 3px 6px; }
   .facts { grid-template-columns: 1fr; gap: 10px; } .facts b { font-size: 19px; } .facts span { font-size: 14px; }
   .scene[data-id="cierre"] .sources { position: static; width: auto; margin-top: 16px; }
   .notes { top: 54px; bottom: 54px; left: 12px; right: 12px; width: auto; }

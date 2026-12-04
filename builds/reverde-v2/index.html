@@ -10,7 +10,7 @@
 <body data-scene="inicio">
 
 <div class="stage" id="stage">
-  <canvas id="gl" aria-label="Vista 3D de la chacra, el dispositivo ReVerde y la app"></canvas>
+  <canvas id="gl" aria-label="Vista 3D del terreno, el dispositivo ReVerde y la app"></canvas>
   <canvas id="fx" aria-hidden="true"></canvas>
   <div id="labels" aria-hidden="true"></div>
 </div>
@@ -27,52 +27,52 @@
   <section class="scene" data-id="inicio">
     <p class="ctx seq">Technovita presenta</p>
     <h1 class="title seq">ReVerde Amazonía</h1>
-    <p class="lede seq">Recuperamos los suelos que dejó la minería, y lo demostramos con datos.</p>
+    <p class="lede seq">Recuperamos los suelos que dejó la minería y lo demostramos con datos.</p>
     <button class="cta seq" id="start" type="button">▶ Ver cómo funciona</button>
     <p class="meta seq">Reto Amazonía Viva · ISC 2027 · UNSA</p>
-    <template class="note"><p class="who">Habla: Rodrigo</p><p>Buenos días. Somos Technovita, de la UNSA, en Arequipa: tecnología para la vida y el ambiente.</p><p>Esto es ReVerde Amazonía: un kit de bajo costo para que una familia recupere su chacra dañada por la minería en Madre de Dios, y lo pueda demostrar con datos.</p></template>
+    <template class="note"><p class="who">≈ 15 s</p><p>Buenos días. Somos Technovita, de la UNSA, y les traemos ReVerde Amazonía: un kit barato para que una familia recupere el terreno que le dejó la minería en Madre de Dios y pueda demostrar que se está recuperando.</p></template>
   </section>
 
   <section class="scene" data-id="problema">
     <p class="ctx">Madre de Dios, Perú</p>
     <h2>La minería dejó la tierra muerta</h2>
-    <div class="chips"><span class="chip"><b>139 mil ha</b> deforestadas por minería en la Amazonía peruana</span><span class="chip"><b>~13 000 ha</b> de pozas en la cuenca del Madre de Dios</span></div>
-    <p class="src">Fuentes: Conservación Amazónica ACCA (2026) · Mongabay Latam con MapBiomas Agua (2026)</p>
-    <template class="note"><p class="who">Habla: Sebastián</p><p>En Madre de Dios, la minería de oro dejó suelos pelados, duros y llenos de pozas.</p><p>Son 139 mil hectáreas deforestadas por minería en la Amazonía peruana y unas 13 mil hectáreas de pozas en la cuenca del Madre de Dios.</p><p>Las familias que quieren volver a sembrar no saben por dónde empezar: qué parte de su chacra está peor y qué hacer primero.</p></template>
+    <div class="chips"><span class="chip"><b>139 mil ha</b> deforestadas por minería en la Amazonía peruana</span><span class="chip">Unas <b>13 000 ha</b> de pozas en la cuenca del Madre de Dios</span></div>
+    <p class="src">Fuentes: Energiminas (dic. 2025) · Mongabay Latam con MapBiomas Agua (2026)</p>
+    <template class="note"><p class="who">≈ 20 s</p><p>En la Amazonía peruana, la minería de oro ya deforestó 139 mil hectáreas, y Madre de Dios es donde más golpea. Solo en su cuenca hay unas 13 000 hectáreas de pozas. Y el mercurio no se va solo, ni aunque le pidas por favor.</p></template>
   </section>
 
   <section class="scene" data-id="kit">
     <p class="ctx">El dispositivo</p>
-    <h2>Todo cabe en tu mano</h2>
-    <div class="chips"><span class="chip">Un botón · tres luces</span><span class="chip">Funciona sin celular</span></div>
-    <template class="note"><p class="who">Habla: Rodrigo</p><p>Por dentro: un ESP32 con Bluetooth y un sensor de suelo que mide humedad, pH, conductividad y temperatura, y estima nutrientes.</p><p>En el mango va una celda de carga que mide cuánto cuesta clavar: eso es la compactación. En la punta, un sensor de color que estima la materia orgánica. Además GPS, batería recargable y un panel solar pequeño.</p><p>Por fuera: un botón, tres luces y un pitido. Carcasa cerrada con empaquetadura, pensada para lluvia y barro.</p></template>
+    <h2>Cabe en una mano</h2>
+    <div class="chips"><span class="chip">Un botón y tres luces</span><span class="chip">Funciona sin celular</span></div>
+    <template class="note"><p class="who">≈ 15 s</p><p>Esta es la sonda ReVerde. Por dentro lleva una placa ESP32, sensores de suelo, GPS y una batería con panel solar. Por fuera tiene un botón y tres luces, y funciona incluso sin celular.</p></template>
   </section>
 
   <section class="scene" data-id="conectar">
     <p class="ctx">La app</p>
-    <h2>Escanea y listo</h2>
+    <h2>Escanea el código y listo</h2>
     <div class="chips"><span class="chip">Sin cuentas ni contraseñas</span><span class="chip">Funciona sin señal</span></div>
-    <template class="note"><p class="who">Habla: Rodrigo</p><p>La app no pide cuentas ni contraseñas. Escaneas el código del mango, se conecta por Bluetooth y listo.</p><p>Funciona sin señal y sincroniza después. Si sabes usar WhatsApp, sabes usar ReVerde.</p></template>
+    <template class="note"><p class="who">≈ 15 s</p><p>Para empezar, la familia escanea el código del dispositivo con la app. No hay cuentas ni contraseñas, y todo funciona sin señal.</p></template>
   </section>
 
   <section class="scene" data-id="escaneo">
-    <p class="ctx">Fotos del celular + satélite + relieve</p>
-    <h2>Tu chacra, en zonas de colores</h2>
-    <template class="note"><p class="who">Habla: Alberth</p><p>Primero el terreno. Caminas el borde y el GPS dibuja tu chacra. Con fotos del celular, la imagen satelital y la elevación pública armamos el terreno en 3D.</p><p>Sacamos un bloque, le trazamos las curvas de nivel y lo pintamos por zonas. Rojo: atender ya. Amarillo: mejorando. Verde: recuperado.</p><p>La app también te cuenta lo que dicen los datos públicos: cuándo perdió su bosque esa zona, a cuánto está de una poza y si hay concesiones cerca. Son referencias generales; el estado real de cada parte lo medimos en la chacra.</p></template>
+    <p class="ctx">Fotos del celular, satélite y relieve</p>
+    <h2>Tu terreno, pintado por zonas</h2>
+    <template class="note"><p class="who">≈ 20 s</p><p>Luego camina el borde de su terreno y toma fotos. La app junta esas fotos con la imagen satelital y el relieve, arma el terreno en 3D y lo divide en zonas de colores.</p></template>
   </section>
 
   <section class="scene" data-id="medir">
-    <p class="ctx">En la chacra</p>
-    <h2>Clavas y presionas</h2>
-    <div class="chips"><span class="chip result"><i class="dot r"></i>Humedad baja · Dureza alta · Vida del suelo poca</span></div>
-    <template class="note"><p class="who">Habla: Rodrigo</p><p>La app te guía a cada punto y el celular vibra al llegar.</p><p>Clavas, presionas Medir: tres pulsos, un pitido y una luz. Aquí salió roja: humedad baja, suelo duro, poca vida.</p><p>Los datos viajan al celular. Punto 4 de 12, guardado.</p></template>
+    <p class="ctx">En el terreno</p>
+    <h2>Clava la sonda y presiona</h2>
+    <div class="chips"><span class="chip result"><i class="dot r"></i>Humedad baja · Dureza alta · Poca vida en el suelo</span></div>
+    <template class="note"><p class="who">≈ 15 s</p><p>En cada punto que marca la app, clava la sonda y presiona. En segundos sabe si el suelo está seco, duro o con poca vida.</p></template>
   </section>
 
   <section class="scene" data-id="datos">
     <p class="ctx">Se sincroniza cuando hay señal</p>
-    <h2>Así cambia cada zona</h2>
-    <div class="chips"><span class="chip">Margen de error visible</span></div>
-    <template class="note"><p class="who">Habla: Alberth</p><p>Cuando vuelve la señal, todo sube a la nube. Ves cómo cambia cada zona: humedad, dureza y vida del suelo.</p><p>El mapa tiene tres vistas: estado de hoy, qué tan rápido se recupera y relieve. Donde hay poca información, el mapa se ve rayado, para que nadie confunda una estimación con una medición.</p></template>
+    <h2>Cada zona guarda su historia</h2>
+    <div class="chips"><span class="chip">Con margen de error a la vista</span></div>
+    <template class="note"><p class="who">≈ 15 s</p><p>Cuando hay señal, los datos se suben solos. Cada zona guarda su historial y cada resultado muestra su margen de error. Es como el antes y después del gimnasio, pero de un terreno, y sin filtros.</p></template>
   </section>
 
   <section class="scene" data-id="hacer">
@@ -80,73 +80,60 @@
     <h2>Qué hacer esta semana en cada zona</h2>
     <div class="chips"><span class="chip">Reglas revisadas por expertos</span></div>
     <ol class="layers" aria-label="Capas de la IA">
-      <li>Reglas de expertos</li><li>Mapas entre puntos</li><li>Fotos de plantas</li><li>Qué zona se recupera antes</li><li>Chacras parecidas a la tuya</li><li>Asistente por voz</li>
+      <li>Reglas de expertos</li><li>Mapas entre puntos</li><li>Fotos de plantas</li><li>Qué zona se recupera antes</li><li>Terrenos parecidos al tuyo</li><li>Asistente por voz</li>
     </ol>
-    <template class="note"><p class="who">Habla: Sebastián</p><p>Cada zona tiene una tarjeta con lo que hay que hacer esta semana.</p><p>Zona del fondo, roja: suelo duro y seco. Cubre esta parte con hojas secas y ramas. Opción técnica: biocarbón en los hoyos. Vuelve a medir en 15 días.</p><p>Qué plantar: pioneras como la bolaina en lo amarillo, castaña en lo verde. </p><p class="who">Habla: Alberth</p><p>Le tomas foto a tu plantón y la IA te dice si está sano, débil o muerto. La IA va en capas. Empezamos con reglas de expertos y la IA aprende con cada medición. Nunca inventa dosis.</p></template>
+    <template class="note"><p class="who">≈ 20 s</p><p>Con esos datos, la app le dice qué hacer esta semana en cada zona, con un dibujo y por voz: por ejemplo, cubrir con hojas secas o sembrar especies pioneras. Las reglas las revisan expertos, y la IA aprende con cada medición.</p></template>
   </section>
 
   <section class="scene" data-id="mercurio">
     <p class="ctx">Muestra para laboratorio</p>
     <h2>El mercurio se mide en laboratorio</h2>
     <div class="chips"><span class="chip">El resultado llega a la app</span></div>
-    <p class="src">El dispositivo ReVerde no mide mercurio.</p>
-    <template class="note"><p class="who">Habla: Gabriela</p><p>Nuestro dispositivo no mide mercurio. Para eso hace falta un laboratorio.</p><p>La app te pide una muestra en la zona más cercana a la poza. Tierra en una bolsita con QR, la dejas en el punto de acopio y el resultado del laboratorio llega a la app: seguro para cultivar, o no siembres alimentos aquí todavía.</p><p><em>Spoiler: el mercurio no se va solo, ni aunque le pidas por favor.</em></p><p><em>Resultados en semanas. El plantón no espera.</em></p></template>
+    <p class="src">La sonda ReVerde no mide mercurio.</p>
+    <template class="note"><p class="who">≈ 15 s</p><p>El mercurio no lo mide la sonda. Cuando una zona está cerca de una poza, la app pide una muestra en una bolsita con código QR. La muestra va a un laboratorio y el resultado vuelve a la app.</p></template>
   </section>
 
   <section class="scene" data-id="tiempo">
     <p class="ctx">Seguimiento</p>
     <h2>De rojo a verde, medición tras medición</h2>
-    <div class="chips"><span class="chip">Nueva medición cada 15 días</span><span class="chip">Reporte para la ONG en un botón</span></div>
-    <template class="note"><p class="who">Habla: Alberth</p><p>Cada 15 días la app te recuerda volver a medir. Con cada medición, las zonas pasan de rojo a verde.</p><p><em>Como el antes y después de un gimnasio, pero de una chacra. Y sin filtros.</em></p><p>Con un botón, el reporte técnico, con márgenes de error y el mapa 3D, va a la ONG o a la institución que financia. El agricultor no necesita verlo.</p></template>
+    <div class="chips"><span class="chip">Nueva medición cada 15 días</span><span class="chip">Reporte para la ONG con un botón</span></div>
+    <template class="note"><p class="who">≈ 15 s</p><p>Cada 15 días se vuelve a medir, y se ve cómo las zonas pasan de rojo a verde. Con un botón, la familia manda el reporte a la ONG o a quien esté financiando.</p></template>
   </section>
 
   <section class="scene wide" data-id="existe">
     <p class="ctx">Lo que ya existe</p>
-    <h2>Nosotros vamos a la chacra familiar</h2>
-    <dl class="rows">
-      <div><dt>IIAP</dt><dd>Bioabonos · reconocido por la FAO · 500 ha en comunidades nativas</dd></div>
-      <div><dt>CINCIA</dt><dd>Biocarbón y microorganismos</dd></div>
-      <div><dt>ReForest LATAM</dt><dd>Drones y semillas</dd></div>
-      <div><dt>Dendra</dt><dd>Drones e IA para grandes minas</dd></div>
-      <div class="us"><dt>ReVerde</dt><dd>La chacra de una familia, medida y guiada</dd></div>
-    </dl>
-    <div class="chips"><span class="chip">Bajo costo y con datos de cada medición</span></div>
-    <template class="note"><p class="who">Habla: Brayan</p><p>El IIAP recupera suelos con bioabonos, está reconocido por la FAO y tiene un proyecto de 500 hectáreas en comunidades nativas. CINCIA investiga biocarbón y microorganismos. ReForest LATAM siembra con drones, y Dendra usa drones e IA en grandes minas.</p><p>Nosotros trabajamos en la chacra de cada familia, con un kit barato y datos de cada medición. Queremos sumar a lo que ellos ya hacen.</p></template>
+    <h2>Nosotros vamos al terreno familiar</h2>
+    <dl class="rows"><div><dt>IIAP</dt><dd>Bioabonos, reconocido por la FAO, 500 ha en comunidades nativas</dd></div><div><dt>CINCIA</dt><dd>Biocarbón y microorganismos</dd></div><div><dt>ReForest LATAM</dt><dd>Drones y semillas</dd></div><div><dt>Dendra</dt><dd>Drones e IA para grandes minas</dd></div><div class="us"><dt>ReVerde</dt><dd>El terreno de una familia, medido y guiado</dd></div></dl>
+    <div class="chips"><span class="chip">Bajo costo y datos en cada medición</span></div>
+    <template class="note"><p class="who">≈ 15 s</p><p>Ya hay quienes trabajan en esto, como el IIAP y el CINCIA, y empresas como Dendra para minas grandes. Nosotros vamos al terreno de cada familia.</p></template>
   </section>
 
   <section class="scene wide" data-id="negocio">
     <p class="ctx">Modelo de negocio</p>
-    <h2>La familia lo usa, paga quien financia</h2>
+    <h2>La familia lo usa; paga quien financia la recuperación</h2>
     <div class="cols">
       <div><h3>Usa</h3><p>Familias y comunidades</p></div>
-      <div><h3>Pagan</h3><p>Estado · ONG y proyectos de carbono · mineros en formalización · cooperativas</p></div>
+      <div><h3>Pagan</h3><p>Estado, ONG y proyectos de carbono, mineros en formalización, cooperativas</p></div>
     </div>
     <h3>Ingresos</h3>
-    <ul class="list"><li>Kit por comunidad</li><li>Suscripción de reportes</li><li>Servicio de muestras de mercurio</li><li>Insumos: ReVerde Bio, biocarbón de cáscara de castaña con bacterias nativas <span class="tag">en investigación</span></li></ul>
-    <template class="note"><p class="who">Habla: Brayan</p><p>Quien usa ReVerde es la familia o la comunidad. Quien paga es quien financia la recuperación: el Estado, ONG y proyectos de carbono, mineros en formalización que necesitan remediar, y cooperativas.</p><p>Ingresos: el kit por comunidad, la suscripción de reportes, el servicio de muestras de mercurio y, más adelante, insumos como ReVerde Bio, que todavía está en investigación.</p></template>
+    <ul class="list"><li>Kit por comunidad</li><li>Suscripción de reportes</li><li>Servicio de muestras de mercurio</li><li>Insumos como ReVerde Bio (biocarbón de cáscara de castaña con bacterias nativas) <span class="tag">en investigación</span></li></ul>
+    <template class="note"><p class="who">≈ 15 s</p><p>La familia usa ReVerde, y paga quien financia la recuperación: el Estado, ONG y proyectos de carbono, mineros en formalización o cooperativas.</p></template>
   </section>
 
   <section class="scene wide" data-id="costos">
     <p class="ctx">Costos estimados</p>
-    <h2>Cuesta menos que un celular básico</h2>
-    <dl class="rows money">
-      <div><dt>Dispositivo</dt><dd>≈ S/ 330</dd></div>
-      <div><dt>Compactación + color</dt><dd>≈ S/ 55</dd></div>
-      <div><dt>Satélite y datos públicos</dt><dd>S/ 0</dd></div>
-      <div><dt>Plataforma</dt><dd>≈ S/ 200 al año</dd></div>
-      <div><dt>Análisis de mercurio, por muestra</dt><dd>≈ S/ 120</dd></div>
-      <div class="us"><dt>Kit completo</dt><dd>≈ S/ 385</dd></div>
-    </dl>
-    <p class="src">Montos estimados con precios de tiendas de electrónica y laboratorios acreditados en Perú (2026).</p>
-    <template class="note"><p class="who">Habla: Brayan</p><p>Los números son estimados. El dispositivo, unos 330 soles. La celda de carga con su amplificador y el sensor de color suman unos 55. Los datos satelitales y públicos cuestan cero. La plataforma, unos 200 soles al año. El análisis de mercurio en un laboratorio acreditado, unos 120 soles por muestra.</p><p>El kit completo sale en unos 385 soles: menos que un celular básico.</p></template>
+    <h2>≈ S/ 385 por kit, para toda la comunidad</h2>
+    <dl class="rows money"><div><dt>Dispositivo</dt><dd>≈ S/ 330</dd></div><div><dt>Compactación y color</dt><dd>≈ S/ 55</dd></div><div><dt>Satélite y datos públicos</dt><dd>S/ 0</dd></div><div><dt>Plataforma</dt><dd>≈ S/ 200 al año</dd></div><div><dt>Análisis de mercurio por muestra</dt><dd>≈ S/ 120</dd></div><div class="us"><dt>Kit completo</dt><dd>≈ S/ 385</dd></div></dl>
+    <p class="src">Montos estimados por el equipo; por confirmar con cotizaciones.</p>
+    <template class="note"><p class="who">≈ 15 s</p><p>Estimamos que cada kit cuesta unos 385 soles y le sirve a toda una comunidad. Las imágenes satelitales y los datos públicos son gratuitos.</p></template>
   </section>
 
   <section class="scene wide" data-id="impacto">
     <p class="ctx">Impacto</p>
     <h2>Lo que vamos a medir</h2>
-    <ul class="list"><li>Zonas que pasan de rojo a verde</li><li>% de plantones vivos</li><li>Mercurio antes y después</li><li>Familias que vuelven a producir</li></ul>
-    <div class="chips"><span class="chip">ODS 15 · 3 · 6</span><span class="chip">Biodiversidad · Comunidades Amazónicas</span></div>
-    <template class="note"><p class="who">Habla: Brayan</p><p>Vamos a medir el impacto con cuatro indicadores: zonas que pasan de rojo a verde, porcentaje de plantones vivos, mercurio antes y después, y familias que vuelven a producir.</p><p>Aporta a los ODS 15, 3 y 6, y a los ejes de Biodiversidad y Comunidades Amazónicas.</p></template>
+    <ul class="list"><li>Zonas que pasan de rojo a verde</li><li>Porcentaje de plantones vivos</li><li>Mercurio antes y después</li><li>Familias que vuelven a producir</li></ul>
+    <div class="chips"><span class="chip">ODS 15 · 3 · 6</span><span class="chip">Biodiversidad y Comunidades Amazónicas</span></div>
+    <template class="note"><p class="who">≈ 15 s</p><p>Vamos a medir cuántas zonas pasan de rojo a verde, cuántos plantones sobreviven, el mercurio antes y después, y cuántas familias vuelven a producir.</p></template>
   </section>
 
   <section class="scene wide" data-id="evidencia">
@@ -155,12 +142,12 @@
     <p class="flag">Validación de escritorio · aún sin datos de campo</p>
     <ul class="facts">
       <li><b>+10 fuentes revisadas</b><span>Estudios y datos públicos sobre minería, suelos y restauración en Madre de Dios.</span></li>
-      <li><b>5 soluciones comparadas</b><span>Stenon (Alemania), AgroCares (Países Bajos), Bhu-Parikshak (India), SoilPal (Kenia) e IIAP (Perú). Ninguna está enfocada en suelos dañados por la minería.</span></li>
-      <li><b>Prototipo navegable</b><span>Esta misma presentación muestra la app funcionando.</span></li>
-      <li><b>Kit estimado en ≈ S/ 330</b><span>Con precios de componentes en Perú.</span></li>
+      <li><b>5 soluciones comparadas</b><span>Stenon (Alemania), AgroCares (Países Bajos), Bhu-Parikshak (India), SoilPal (Kenia) e IIAP (Perú). Ninguna trabaja con suelos dañados por minería.</span></li>
+      <li><b>Prototipo navegable</b><span>Esta presentación muestra la app funcionando.</span></li>
+      <li><b>Kit estimado en ≈ S/ 385</b><span>Con precios de componentes en Perú.</span></li>
     </ul>
     <p class="next">Siguiente paso: 15 entrevistas con familias y técnicos de Madre de Dios.</p>
-    <template class="note"><p class="who">Habla: Gabriela</p><p>Hasta hoy validamos en escritorio, todavía sin datos de campo. Revisamos más de diez fuentes sobre minería, suelos y restauración en Madre de Dios.</p><p>Comparamos cinco soluciones: Stenon, AgroCares, Bhu-Parikshak, SoilPal y el IIAP. Ninguna está enfocada en suelos dañados por la minería.</p><p>Esta presentación es nuestro prototipo navegable, y el kit lo estimamos en unos 330 soles. El siguiente paso son 15 entrevistas con familias y técnicos de Madre de Dios.</p></template>
+    <template class="note"><p class="who">≈ 20 s</p><p>Hasta ahora validamos en escritorio. Revisamos más de diez fuentes y comparamos cinco soluciones parecidas; ninguna trabaja con suelos dañados por minería. Además armamos este prototipo. Nuestro siguiente paso son 15 entrevistas con familias de Madre de Dios.</p></template>
   </section>
 
   <section class="scene wide" data-id="equipo">
@@ -174,28 +161,24 @@
       <li><span class="av">GC</span><b>Gabriela Canaza</b><small>Biología · Validación en campo, laboratorio y ReVerde Bio</small></li>
     </ul>
     <p class="src">Experiencia: NASA Space Apps Challenge 2026 · Hackathon BIM + IA UNSA 2026</p>
-    <template class="note"><p class="who">Habla: cada integrante, una frase</p><p><b>Rodrigo:</b> Soy Rodrigo, de Ingeniería de Sistemas; armo el dispositivo y la app.</p><p><b>Alberth:</b> Soy Alberth, de Sistemas; trabajo los datos, los mapas satelitales y las recomendaciones.</p><p><b>Brayan:</b> Soy Brayan, de Sistemas y Economía; veo el modelo de negocio, los costos y el impacto.</p><p><b>Sebastián:</b> Soy Sebastián, de Biología; me encargo de la salud del suelo y de qué especies plantar.</p><p><b>Gabriela:</b> Soy Gabriela, de Biología; valido en campo y en laboratorio, y desarrollo ReVerde Bio.</p><p><em>Dormimos poco y programamos mucho. Ahora queremos sembrar.</em></p></template>
+    <template class="note"><p class="who">≈ 20 s</p><p>Somos cinco: tres de Ingeniería de Sistemas, uno de ellos también economista, y dos biólogos. Ya construimos prototipos juntos en la NASA Space Apps y en la Hackathon BIM + IA de la UNSA.</p></template>
   </section>
 
   <section class="scene" data-id="cierre">
-    <p class="ctx">Próximos pasos</p>
-    <h2 class="pilot">Piloto Chacra Semilla</h2>
+    <p class="ctx">Próximo paso</p>
+    <h2 class="pilot">Piloto Terreno Semilla</h2>
     <p class="flag">Plan estimado</p>
-    <dl class="rows">
-      <div><dt>Lugar</dt><dd>Una chacra dañada en Madre de Dios · buscamos la familia que quiera sumarse</dd></div>
-      <div><dt>Plan</dt><dd>1 ha · 12 puntos de medición fijos · cada 15 días · 6 meses · laboratorio en 6 puntos, al inicio y al final</dd></div>
-      <div><dt>Meta</dt><dd>Al menos una zona pasa de rojo a amarillo en 6 meses</dd></div>
-      <div><dt>Aliados a buscar</dt><dd>IIAP · CINCIA · laboratorios de la UNSA</dd></div>
-    </dl>
+    <dl class="rows"><div><dt>Lugar</dt><dd>Un terreno dañado en Madre de Dios; buscamos una familia que quiera sumarse</dd></div><div><dt>Plan</dt><dd>1 ha · 12 puntos fijos · medición cada 15 días · 6 meses · laboratorio en 6 puntos, al inicio y al final</dd></div><div><dt>Meta</dt><dd>Que al menos una zona pase de rojo a amarillo en 6 meses</dd></div><div><dt>Aliados a buscar</dt><dd>IIAP · CINCIA · laboratorios de la UNSA</dd></div></dl>
     <p class="sources">Fuentes: Energiminas (dic. 2025) · Mongabay Latam (2026), análisis con MapBiomas Agua · Conservación Amazónica ACCA (2026) · IIAP y Minam (gob.pe, 2026) · CINCIA · Lefebvre et al., Forests (2019) · GEOCATMIN (INGEMMET) · Geobosques (MINAM) · Amazon Mining Watch · ReForest LATAM (Forbes Argentina) · Dendra (dendra.io)</p>
-    <template class="note"><p class="who">Habla: Gabriela</p><p>El siguiente paso es el piloto Chacra Semilla: una hectárea dañada en Madre de Dios. Todavía no tenemos la chacra: estamos buscando una familia que quiera sumarse, y por eso todo esto es un plan estimado. Doce puntos fijos, medidos cada 15 días durante 6 meses, y en 6 de ellos comparamos con laboratorio al inicio y al final. La meta: que al menos una zona pase de rojo a amarillo. Buscamos al IIAP, a CINCIA y a los laboratorios de la UNSA.</p><p class="who">Habla: Brayan</p><p>Devolvamos el bosque a Madre de Dios, una chacra a la vez. Gracias.</p></template>
+    <template class="note"><p class="who">Próximo paso · ≈ 15 s</p><p>Queremos empezar con el piloto Terreno Semilla: una hectárea en Madre de Dios, doce puntos fijos y una medición cada 15 días durante seis meses.</p><p class="who">Cierre (pantalla verde) · ≈ 10 s</p><p>Buscamos mentoría, un laboratorio aliado y una familia para el piloto. Devolvamos el bosque a la Amazonía, un terreno a la vez. Gracias.</p></template>
   </section>
 
 </main>
 
 <section class="finale" id="finale" aria-hidden="true">
   <img class="finale-logo" src="assets/technovita-logo-tagline.svg" alt="Technovita · Tecnología para la vida y el ambiente">
-  <p class="finale-line">Devolvamos el bosque a Madre de Dios,<br>una chacra a la vez.</p>
+  <p class="finale-line">Devolvamos el bosque a la Amazonía,<br>un terreno a la vez.</p>
+  <p class="finale-ask">Buscamos mentoría, un laboratorio aliado y una familia para el piloto.</p>
   <p class="finale-by"><b>Technovita</b> · UNSA, Arequipa<span id="contacto"></span></p>
 </section>
 
