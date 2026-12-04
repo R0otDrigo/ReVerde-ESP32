@@ -8,6 +8,8 @@ import { buildDevice } from './device.js';
 import { SW, SH, drawScreen, drawLogo } from './screens.js';
 import { DEPTH, CHUNK, MEASURE, FOCUS_RED, MERCURY, baseHeight, fbm } from './field.js';
 
+// Contact shown on the closing screen (email, social). Leave empty to show nothing.
+const CONTACTO = '';
 const gsap = window.gsap;
 gsap.defaults({ overwrite: 'auto' });
 const $ = (s, r = document) => r.querySelector(s);
@@ -200,17 +202,18 @@ const SCENES = [
     at(tl, 9, { scr: 1 }, 6, 'none');
     at(tl, 11.6, { zoneVis: 0.35 }, 2);
   }],
-  ['existe', 'Lo que existe', 13, PITCH, (tl) => at(tl, 0, { spinW: 0.45 }, 13, 'none')],
-  ['negocio', 'Negocio', 14, PITCH, (tl) => at(tl, 0, { spinW: 0.45 }, 14, 'none')],
-  ['costos', 'Costos', 12, PITCH, (tl) => at(tl, 0, { spinW: 0.4 }, 12, 'none')],
+  ['existe', 'Lo que existe', 11, PITCH, (tl) => at(tl, 0, { spinW: 0.45 }, 11, 'none')],
+  ['negocio', 'Negocio', 12, PITCH, (tl) => at(tl, 0, { spinW: 0.45 }, 12, 'none')],
+  ['costos', 'Costos', 10, PITCH, (tl) => at(tl, 0, { spinW: 0.4 }, 10, 'none')],
   ['impacto', 'Impacto', 12, Object.assign({}, PITCH, { zoneVis: 0.35 }), (tl) => at(tl, 0, { spinW: 0.4 }, 12, 'none')],
-  ['evidencia', 'Evidencia', 12, PITCH, (tl) => at(tl, 0, { spinW: 0.4 }, 12, 'none')],
-  ['equipo', 'Equipo', 20, PITCH, (tl) => at(tl, 0, { spinW: 0.6 }, 20, 'none')],
-  ['cierre', 'Próximos pasos', 18, Object.assign({}, PITCH, { shift: 0.27 }), (tl) => {
+  ['evidencia', 'Evidencia', 18, PITCH, (tl) => at(tl, 0, { spinW: 0.4 }, 18, 'none')],
+  ['equipo', 'Equipo', 24, PITCH, (tl) => at(tl, 0, { spinW: 0.6 }, 24, 'none')],
+  ['cierre', 'Próximos pasos', 22, Object.assign({}, PITCH, { shift: 0.27 }), (tl) => {
     tl.call(makeTiles, null, 1.15);
-    at(tl, 1.3, { tiles: 1 }, 5.5, 'none');
-    at(tl, 1.3, { el: 1.05, dist: 66, az: 0.2, ty: -1, spinW: 0.2 }, 7, 'power2.inOut');
-    tl.call(() => { $('#finale').classList.add('on'); document.body.classList.add('green'); }, null, 8.6);
+    tl.call(() => document.body.classList.add('joining'), null, 4.2);
+    at(tl, 4.2, { shift: 0, el: 0.95, dist: 58, az: 0.15, tx: 0, tz: 0, ty: -1, spinW: 0.2 }, 4.5, 'power2.inOut');
+    at(tl, 4.6, { tiles: 1 }, 4.6, 'none');
+    tl.call(() => { $('#finale').classList.add('on'); document.body.classList.add('green'); }, null, 10.4);
   }],
 ].map(([id, name, sec, base, build]) => ({ id, name, sec, base, build }));
 const TOTAL = SCENES.reduce((s, x) => s + x.sec, 0);
@@ -222,10 +225,11 @@ let tiles = [];
 function clearTiles() { tiles.forEach((c) => world.remove(c)); tiles = []; }
 function makeTiles() {
   clearTiles();
+  chacra.update(Object.assign({ t: 0 }, ST));   // clones copy the current tree state, so bring it up to date first
   for (let k = 0; k < 6; k++) {
     const a = (k / 6) * Math.PI * 2 + 0.3, c = chacra.group.clone();
     c.traverse((o) => { o.castShadow = false; });
-    c.userData.to = new THREE.Vector3(Math.cos(a) * 12.4, 0, Math.sin(a) * 10.6); c.rotation.y = 1.3 + k * 1.9; c.visible = false;
+    c.userData.to = new THREE.Vector3(Math.cos(a) * 10.6, 0, Math.sin(a) * 9.0); c.rotation.y = 1.3 + k * 1.9; c.scale.setScalar(1); c.visible = false;
     world.add(c); tiles.push(c);
   }
 }
@@ -233,7 +237,7 @@ const els = SCENES.map((s) => $(`.scene[data-id="${s.id}"]`));
 function goTo(i, fromPlay = false) {
   i = Math.max(0, Math.min(SCENES.length - 1, i));
   if (tl) tl.kill();
-  clearTiles(); $('#finale').classList.remove('on'); document.body.classList.remove('green');
+  clearTiles(); $('#finale').classList.remove('on'); document.body.classList.remove('green', 'joining');
   const sc = SCENES[i]; cur = i; enteredAt = performance.now();
   els.forEach((e, k) => { e.classList.toggle('active', k === i); e.querySelectorAll('.on').forEach((x) => x.classList.remove('on')); });
   document.body.dataset.scene = sc.id;
@@ -366,7 +370,7 @@ function frame() {
     if (dr.parent !== studio) studio.add(dr);
     const s = ST.dvS * (mobile ? 1.05 : 1);
     dr.visible = s > 0.01; dr.scale.setScalar(Math.max(0.001, s));
-    dr.position.set(ST.dvX * (mobile ? 0.4 : 1), ST.dvY * (mobile ? 0.75 : 1) + Math.sin(t * 0.9) * 0.05, 0); dr.rotation.set(0.06 + Math.sin(t * 0.5) * 0.02, ST.dvRY + Math.sin(t * 0.4) * 0.05, 0);
+    dr.position.set(ST.dvX * (mobile ? 1.0 : 1), ST.dvY * (mobile ? 0.75 : 1) + Math.sin(t * 0.9) * 0.05, 0); dr.rotation.set(0.06 + Math.sin(t * 0.5) * 0.02, ST.dvRY + Math.sin(t * 0.4) * 0.05, 0);
   }
   device.update(ST);
 
@@ -442,4 +446,5 @@ document.fonts.ready.then(() => {
   document.documentElement.classList.add('ready');
   requestAnimationFrame(frame);
 });
+if (CONTACTO) $('#contacto').textContent = ' · ' + CONTACTO;
 window.reverde = { goTo, SCENES, ST, device, studio, scam, renderer, world, cam, get tiles() { return tiles; }, get cur() { return cur; }, get tl() { return tl; } };

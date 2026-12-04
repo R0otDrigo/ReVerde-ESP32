@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Technovita"><title>Technovita</title><defs><linearGradient id="tvi" x1="18" y1="104" x2="102" y2="16" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#2E9E5B"/><stop offset="1" stop-color="#8BE36A"/></linearGradient></defs>
+<g fill="none" stroke="url(#tvi)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M24 98C18 60 46 24 100 18C98 66 66 96 24 98Z" stroke-width="7" fill="url(#tvi)" fill-opacity=".12"/>
+<path d="M24 98L13 109" stroke-width="7"/>
+<path d="M31 91L86 32" stroke-width="5"/>
+<path d="M38.7 82.7L31.4 75.9V69.5" stroke-width="4"/>
+<path d="M47.4 73.4L55 80.5H60" stroke-width="4"/>
+<path d="M61.9 57.9L54.6 51.1V45" stroke-width="4"/>
+<path d="M76.4 42.4L83.7 49.2V53" stroke-width="4"/>
+</g>
+<g fill="#FFFFFF" stroke="url(#tvi)" stroke-width="3.5">
+<circle cx="31.4" cy="65.5" r="4.2"/><circle cx="64.2" cy="80.5" r="4.2"/><circle cx="54.6" cy="41" r="4.2"/><circle cx="83.7" cy="57" r="4.2"/><circle cx="88.5" cy="29.5" r="4.6"/>
+</g></svg>

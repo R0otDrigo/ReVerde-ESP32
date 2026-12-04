@@ -10,8 +10,10 @@ Abrir: doble clic en `index.html` (funciona sin internet; mejor en Chrome o Edge
 - Durante la intro, cualquier tecla o clic la salta.
 
 ## Qué completar
-- Logo: reemplaza `assets/novita-logo.svg` por el logo real (mismo nombre).
-- Textos entre corchetes en `index.html`: integrantes, evidencia, costos `[S/ __]`, piloto, contacto. Las notas del presentador están en los `<template class="note">` de cada escena.
+- Logos: los cuatro SVG de `assets/` (`novita-logo.svg`, `novita-logo-dark.svg`, `technovita-icon.svg`, `technovita-logo-tagline.svg`) son provisionales. Reemplázalos por los archivos reales con el mismo nombre.
+- Contacto: llena `const CONTACTO = ''` al inicio de `src/main.js` y ejecuta `npm run build`. Si queda vacío, no se muestra.
+- Comunidad del piloto Chacra Semilla: por confirmar.
+- Las notas del presentador (tecla N) están en los `<template class="note">` de cada escena y dicen quién habla.
 
 ## Editar el 3D
 Código en `src/` (chacra.js, device.js, screens.js, main.js). Después de editar:
