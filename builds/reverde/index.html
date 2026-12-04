@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ReVerde Amazonía · Novita Tech · ISC 2027</title>
+<meta name="description" content="Recuperamos los suelos que dejó la minería en Madre de Dios, y lo demostramos con datos. Pitch de Novita Tech (UNSA) para el Impact Startup Competition 2027.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230F2A22'/><path d='M9 22c0-8 6-13 14-13-1 8-6 13-14 13z' fill='%237FD1A0'/></svg>">
+<link rel="stylesheet" href="scrollcraft.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Stage: one fixed 3D layer for the whole page. Never cuts. -->
+<div class="stage" id="stage" aria-hidden="true">
+  <canvas id="gl"></canvas>
+  <canvas id="fx"></canvas>
+  <p class="stage__caption" id="caption">Pantallas de prototipo · valores de ejemplo entre corchetes</p>
+</div>
+<div class="paper-bg" id="paperBg" aria-hidden="true"></div>
+
+<!-- The divider is the chrome: act names and progress live on it. -->
+<nav class="divider" id="divider" aria-label="Actos de la presentación">
+  <span class="divider__line" aria-hidden="true"><span class="divider__fill" id="dividerFill"></span></span>
+  <ol class="divider__acts" id="dividerActs"></ol>
+  <p class="divider__now" id="dividerNow" aria-live="polite"></p>
+</nav>
+
+<div class="controls" id="controls">
+  <button class="play" id="play" type="button" aria-pressed="false">
+    <svg viewBox="0 0 20 20" aria-hidden="true"><path class="i-play" d="M6 4l10 6-10 6z"/><path class="i-pause" d="M5 4h3.5v12H5zM11.5 4H15v12h-3.5z"/></svg>
+    <span class="play__label">Reproducir</span>
+  </button>
+  <p class="controls__hint"><kbd>←</kbd> <kbd>→</kbd> actos · <kbd>N</kbd> notas</p>
+</div>
+
+<aside class="notes" id="notes" hidden aria-live="polite">
+  <p class="notes__head"><span id="notesAct"></span> <span class="notes__time" id="notesTime"></span></p>
+  <div class="notes__body" id="notesBody"></div>
+  <p class="notes__foot">Total ≈ 5 min · <kbd>N</kbd> para ocultar</p>
+</aside>
+
+<main id="top" class="paper">
+
+<!-- ===================== PARTE A: el problema ===================== -->
+
+<section class="act" id="portada" data-sc-act="flow" data-name="Portada" data-span="2" data-sec="10" data-stops="0.55">
+  <div class="beat">
+    <div class="copy">
+      <p class="presenta" data-q="0"><span class="logo" data-logo><img src="assets/novita-logo.svg" alt="Novita Tech" onerror="this.parentNode.classList.add('is-missing')"><span class="logo__txt">Novita Tech</span></span> <span>presenta</span></p>
+      <h1 class="sc-display hero" data-q="0" data-sc-kinetic="lines">ReVerde Amazonía</h1>
+      <p class="lead" data-q="0">Recuperamos los suelos que dejó la minería, y lo demostramos con datos.</p>
+      <p class="meta" data-q="0">Reto Amazonía Viva · ISC 2027 · UNSA</p>
+    </div>
+  </div>
+  <template class="note">
+    <p>Buenos días. Somos Novita Tech, de la UNSA, y esto es ReVerde Amazonía.</p>
+    <p>Lo que ven a la derecha es un terreno de Madre de Dios: mitad bosque, mitad arena con pozas. Nuestro trabajo es devolverle la vida a la mitad de arena, y poder demostrarlo con datos.</p>
+  </template>
+</section>
+
+<section class="act" id="problema" data-sc-act="flow" data-name="El problema" data-span="2.6" data-sec="16" data-stops="0.3 0.85">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02">El bosque se está volviendo pozas.</h2>
+      <ul class="facts">
+        <li data-q="0.14"><strong>139 mil hectáreas</strong> deforestadas por minería de oro en la Amazonía peruana. Madre de Dios es el foco principal. <cite>Energiminas, dic. 2025</cite></li>
+        <li data-q="0.34"><strong>Cerca de 13 000 hectáreas</strong> de pozas artificiales aparecieron en microcuencas del río Madre de Dios entre 2000 y 2023. <cite>Análisis con MapBiomas Agua, vía Mongabay Latam 2026</cite></li>
+        <li data-q="0.54"><strong>Más de 500 hectáreas</strong> perdidas en la Reserva Nacional Tambopata entre 2025 y 2026. <cite>Conservación Amazónica (ACCA)</cite></li>
+      </ul>
+      <p class="aside-line" data-q="0.74">Spoiler: el mercurio no se va solo, ni aunque le pidas por favor.</p>
+    </div>
+  </div>
+  <template class="note">
+    <p>Miren cómo desaparece el bosque. Esto no es exageración: 139 mil hectáreas deforestadas por minería de oro en la Amazonía peruana, y Madre de Dios es el foco.</p>
+    <p>Donde había bosque quedan pozas: cerca de 13 mil hectáreas de pozas nuevas entre 2000 y 2023. Y solo en Tambopata, más de 500 hectáreas perdidas entre 2025 y 2026.</p>
+    <p>(Pausa corta.) Y un spoiler: el mercurio no se va solo, ni aunque le pidas por favor.</p>
+  </template>
+</section>
+
+<section class="act" id="falla" data-sc-act="flow" data-name="Por qué falla" data-span="2.2" data-sec="14" data-stops="0.75">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02">Recuperar la tierra hoy es lento y a ciegas.</h2>
+      <ol class="fails">
+        <li data-q="0.16"><b>Medir es caro y lento.</b><span>Resultados en semanas. El plantón no espera.</span></li>
+        <li data-q="0.36"><b>Se siembra sin saber cómo está el suelo.</b><span>Sembrar en arena y cruzar los dedos no es un plan.</span></li>
+        <li data-q="0.56"><b>Nadie puede demostrar si funcionó.</b><span>«¿Y creció?» «Confía, hermano.»</span></li>
+      </ol>
+    </div>
+  </div>
+  <template class="note">
+    <p>¿Por qué no se recupera más rápido? Tres razones.</p>
+    <p>Medir es caro y lento: los resultados llegan en semanas, y el plantón no espera. Se siembra sin saber cómo está el suelo: sembrar en arena y cruzar los dedos no es un plan. Y nadie puede demostrar si funcionó. ¿Y creció? Confía, hermano.</p>
+  </template>
+</section>
+
+<!-- ===================== PARTE B: el prototipo en uso ===================== -->
+
+<section class="act" id="dispositivo" data-sc-act="flow" data-name="El dispositivo" data-span="2.8" data-sec="15" data-stops="0.5 0.95">
+  <div class="beat">
+    <div class="copy">
+      <p class="part" data-q="0">El prototipo en uso</p>
+      <h2 class="sc-display h2" data-q="0.02">Una sonda, un botón, tres luces.</h2>
+      <p class="body" data-q="0.12">Se clava en el suelo y presionas <b>Medir</b>. Una luz roja, amarilla o verde y un pitido te dicen cómo está esa parte del terreno. Funciona incluso sin celular.</p>
+      <p class="small" data-q="0.3">Por dentro: ESP32 con Bluetooth, GPS, sensor de suelo todo en uno (humedad, pH, conductividad, temperatura y nutrientes estimados), medidor de compactación en el mango (mide cuánto cuesta clavar), sensor de color en la punta (materia orgánica estimada), batería y panel solar.</p>
+      <p class="small honest" data-q="0.46">No mide mercurio. Eso lo hace un laboratorio, y lo verás más abajo.</p>
+    </div>
+  </div>
+  <template class="note">
+    <p>Esta es nuestra respuesta: ReVerde. Una sonda con mango que se clava en el suelo. Tiene un solo botón, Medir, tres luces y un pitido.</p>
+    <p>Por dentro lleva un ESP32 con Bluetooth, GPS, un sensor de suelo todo en uno, un medidor de compactación en el mango y un sensor de color en la punta. Batería y un panel solar pequeño. Ojo: no mide mercurio, eso va a laboratorio.</p>
+  </template>
+</section>
+
+<section class="act" id="conectar" data-sc-act="flow" data-name="Conectar" data-span="2" data-sec="12" data-stops="0.85">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02">Sin cuentas. Sin contraseñas.</h2>
+      <p class="body" data-q="0.12">Escaneas el código de tu ReVerde y listo: se conectan por Bluetooth.</p>
+      <p class="body" data-q="0.4">La app funciona sin internet y sincroniza cuando hay señal.</p>
+      <p class="kicker" data-q="0.6">Si sabes usar WhatsApp, sabes usar ReVerde.</p>
+    </div>
+  </div>
+  <template class="note">
+    <p>Abrir la app es escanear un código. No hay cuentas ni contraseñas. Se conecta por Bluetooth y funciona sin internet.</p>
+    <p>Si sabes usar WhatsApp, sabes usar ReVerde.</p>
+  </template>
+</section>
+
+<section class="act" id="terreno" data-sc-act="flow" data-name="Tu terreno" data-span="2.8" data-sec="15" data-stops="0.35 0.78">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02 0.9">Camina el borde. Ese es tu terreno.</h2>
+      <p class="body" data-q="0.08 0.9">El GPS dibuja el contorno sobre la imagen satelital.</p>
+      <p class="body" data-q="0.4 0.9">Sin que hagas nada, la app cruza tu terreno con datos abiertos:</p>
+      <ul class="public" data-q="0.46 0.9">
+        <li>«Esta zona perdió su bosque en [2019]» <cite>Geobosques, MINAM</cite></li>
+        <li>«Tu terreno está a [300] m de una poza minera» <cite>MapBiomas Agua y Amazon Mining Watch</cite></li>
+        <li>«Cerca hay concesiones mineras registradas» <cite>GEOCATMIN, INGEMMET</cite></li>
+      </ul>
+      <p class="small" data-q="0.56 0.9">Son referencias, no la verdad exacta de cada metro. Por eso se mide en el terreno.</p>
+    </div>
+  </div>
+  <template class="note">
+    <p>Primero, el agricultor camina por el borde de su terreno y el GPS dibuja el contorno.</p>
+    <p>Sin que haga nada más, la app cruza ese contorno con datos públicos: cuándo se perdió el bosque, a qué distancia hay una poza minera, si hay concesiones cerca. Son referencias; la verdad de cada metro la da la medición.</p>
+  </template>
+</section>
+
+<section class="act act--peak" id="escaneo" data-sc-act="flow" data-name="Escaneo" data-span="4.2" data-sec="24" data-stops="0.2 0.62 0.95" data-peak>
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.3">Fotos, satélite y relieve: tu terreno en 3D.</h2>
+      <p class="body" data-q="0.4">Caminas tomando fotos. La app las combina con la imagen satelital y la elevación pública, y divide el terreno en zonas.</p>
+      <ul class="legend" data-q="0.78">
+        <li><i class="sw sw--r"></i><b>Rojo</b> suelo en mal estado</li>
+        <li><i class="sw sw--y"></i><b>Amarillo</b> se puede recuperar</li>
+        <li><i class="sw sw--g"></i><b>Verde</b> listo para sembrar</li>
+      </ul>
+    </div>
+  </div>
+  <template class="note">
+    <p>(Silencio dos segundos. Dejen que el terreno suba.)</p>
+    <p>Ahora el agricultor toma fotos caminando. La app las junta con la imagen satelital y el relieve público y arma su terreno en 3D.</p>
+    <p>(Mientras pasa la línea.) Y aquí está la magia: el escaneo divide el terreno en zonas. Rojo, suelo en mal estado. Amarillo, se puede recuperar. Verde, listo para sembrar.</p>
+  </template>
+</section>
+
+<section class="act" id="medir" data-sc-act="flow" data-name="Medir" data-span="3" data-sec="16" data-stops="0.22 0.55 0.92">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02">Clavas, presionas, listo.</h2>
+      <ol class="steps">
+        <li data-q="0.06">La app marca un punto. Caminas hacia él y el celular vibra al llegar.</li>
+        <li data-q="0.34">Clavas el ReVerde y presionas Medir: tres pulsos de lectura, un pitido y una luz.</li>
+        <li data-q="0.66">Los datos viajan al celular. Punto 4 de 12, guardado.</li>
+      </ol>
+    </div>
+  </div>
+  <template class="note">
+    <p>Para confirmar cada zona, la app marca puntos. El agricultor camina hacia el punto, el celular vibra al llegar.</p>
+    <p>Clava el ReVerde, presiona Medir. Tres pulsos, pitido, luz. Y los datos pasan solos al celular. Punto 4 de 12, guardado.</p>
+  </template>
+</section>
+
+<section class="act" id="subir" data-sc-act="flow" data-name="Subir datos" data-span="1.8" data-sec="10" data-stops="0.9">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02">Cuando hay señal, sube solo.</h2>
+      <p class="body" data-q="0.14">Las mediciones viajan a la nube y se vuelven gráficas simples: humedad, compactación y vida del suelo a lo largo del tiempo.</p>
+    </div>
+  </div>
+  <template class="note">
+    <p>Cuando hay señal, todo sube solo a la nube. Y se vuelve historia: humedad, compactación y vida del suelo semana a semana.</p>
+  </template>
+</section>
+
+<section class="act" id="mapa" data-sc-act="flow" data-name="Mapa de colores" data-span="2.6" data-sec="16" data-stops="0.2 0.5 0.85">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02">Tu terreno, en tres colores.</h2>
+      <ul class="views" data-q="0.08">
+        <li data-view="0">Estado de hoy</li>
+        <li data-view="1">Qué tan rápido se recupera</li>
+        <li data-view="2">Relieve</li>
+      </ul>
+      <p class="body" data-q="0.22">Donde no hay mediciones cerca, el mapa se ve rayado: «Poca información aquí, mide un punto más».</p>
+      <blockquote class="quip" data-q="0.5">Como el antes y después de un gimnasio, pero de una hectárea. Y sin filtros.</blockquote>
+    </div>
+  </div>
+  <template class="note">
+    <p>Con los puntos, el mapa de colores se afina. Tiene tres vistas: el estado de hoy, qué tan rápido se va a recuperar cada zona, y el relieve.</p>
+    <p>Donde no hay mediciones cerca, el mapa se ve rayado y te pide medir un punto más. No inventa lo que no sabe.</p>
+    <p>Es como el antes y después de un gimnasio, pero de una hectárea. Y sin filtros.</p>
+  </template>
+</section>
+
+<section class="act" id="hacer" data-sc-act="flow" data-name="Qué hacer" data-span="3" data-sec="20" data-stops="0.17 0.4 0.62 0.92">
+  <div class="beat beat--stack">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02 0.7">Qué hacer esta semana.</h2>
+      <p class="body" data-q="0.06 0.7">Una tarjeta por zona, en palabras simples, con dibujo y botón de voz. Casero o técnico, tú eliges.</p>
+      <p class="body" data-q="0.3 0.7">Qué plantar y dónde: en zonas amarillas, pioneras como bolaina y <i>Terminalia amazonia</i>, probadas en suelos mineros de Madre de Dios. En zonas verdes, especies de mayor valor como castaña. Siempre validado con expertos.</p>
+      <p class="body" data-q="0.48 0.7">Una foto del plantón y la app te dice si está sana, débil o muerta.</p>
+    </div>
+    <div class="copy">
+      <h3 class="sc-display h3" data-q="0.7">La IA, sin tecnicismos.</h3>
+      <ul class="ai" data-q="0.72">
+        <li>Desde el día uno: reglas validadas por expertos (agrónomo, IIAP).</li>
+        <li>Mapas que estiman entre puntos y marcan dónde hay poca información.</li>
+        <li>Visión por computadora para las fotos de plantas.</li>
+        <li>Con meses de datos: predice qué zonas se recuperan más rápido, con sensores, satélite, relieve, distancia a pozas y acciones aplicadas.</li>
+        <li>«Lo que funcionó en zonas parecidas a la tuya».</li>
+        <li>Un asistente que explica en palabras simples o por voz, y que nunca inventa dosis.</li>
+      </ul>
+      <p class="kicker" data-q="0.8">Empezamos con reglas de expertos y la IA aprende con cada medición.</p>
+    </div>
+  </div>
+  <template class="note">
+    <p>Lo más importante: la app te dice qué hacer esta semana, zona por zona. Por ejemplo, la zona del fondo está roja: suelo duro y seco. Esta semana, cúbrela con hojas secas y ramas. Todavía no siembres ahí; vuelve a medir en 15 días.</p>
+    <p>Te dice qué plantar: pioneras como bolaina en lo amarillo, castaña en lo verde. Y con una foto, si el plantón está sano.</p>
+    <p>La IA no promete magia el día uno: empezamos con reglas de expertos y la IA aprende con cada medición. Y nunca inventa dosis.</p>
+  </template>
+</section>
+
+<section class="act" id="mercurio" data-sc-act="flow" data-name="Mercurio" data-span="2.2" data-sec="12" data-stops="0.35 0.9">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02">El mercurio se mide en laboratorio.</h2>
+      <p class="body" data-q="0.1">ReVerde no mide mercurio. En la zona más cercana a una poza, la app pide una muestra: echas tierra en una bolsita con código QR, la escaneas y la dejas en el punto de acopio de [tu cooperativa].</p>
+      <p class="body" data-q="0.5">Días después, el resultado del laboratorio llega a la app: «No siembres alimentos en esta zona todavía» o «Seguro para cultivar».</p>
+    </div>
+  </div>
+  <template class="note">
+    <p>El mercurio no lo adivinamos. En la zona más cercana a la poza, la app pide una muestra: tierra en una bolsita con QR, se escanea y se deja en el punto de acopio.</p>
+    <p>Días después llega el resultado del laboratorio: no siembres alimentos aquí todavía, o seguro para cultivar.</p>
+  </template>
+</section>
+
+<section class="act" id="tiempo" data-sc-act="flow" data-name="El tiempo pasa" data-span="2.6" data-sec="12" data-stops="0.45 0.92">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02">Cada 15 días, el mapa cambia.</h2>
+      <p class="body" data-q="0.1">La app te recuerda volver a medir, y la línea de tiempo muestra cómo las zonas pasan de rojo a verde.</p>
+      <p class="body" data-q="0.55">Con un botón, el reporte técnico (números, margen de error, mapa 3D e historial) llega a [ONG]. El agricultor nunca necesita verlo.</p>
+    </div>
+  </div>
+  <template class="note">
+    <p>Y así, cada 15 días. La app recuerda volver a medir y el mapa va cambiando de rojo a verde.</p>
+    <p>Con un botón, el reporte técnico llega a la ONG o al programa que financia. Ese es nuestro diferencial: el agricultor hace lo simple y la institución recibe la prueba.</p>
+  </template>
+</section>
+
+<!-- ===================== PARTE C: el pitch ===================== -->
+
+<section class="act act--pitch" id="existe" data-sc-act="flow" data-name="Lo que ya existe" data-span="1.8" data-sec="16" data-stops="0.6">
+  <div class="beat">
+    <div class="copy">
+      <p class="part" data-q="0">El pitch</p>
+      <h2 class="sc-display h2" data-q="0.02">No empezamos de cero.</h2>
+      <dl class="others" data-q="0.08">
+        <div><dt>IIAP (Minam)</dt><dd>Recupera suelos dañados por minería en Madre de Dios con bioabonos. Reconocido por la FAO; proyecto de 500 ha en comunidades nativas. <b>Aliado y cliente potencial.</b></dd></div>
+        <div><dt>CINCIA</dt><dd>Probó biocarbón y microorganismos en parcelas mineras. <b>Aliado científico.</b></dd></div>
+        <div><dt>ReForest LATAM</dt><dd>Argentina. Semillas encapsuladas, drones y monitoreo satelital.</dd></div>
+        <div><dt>Dendra</dt><dd>Australia. Drones e IA para la rehabilitación de grandes minas.</dd></div>
+      </dl>
+      <p class="place" data-q="0.2"><b>Nuestro lugar:</b> nadie le da a una familia o comunidad de la Amazonía peruana una herramienta barata y simple para medir y demostrar su recuperación.</p>
+    </div>
+  </div>
+  <template class="note">
+    <p>No somos los primeros en esto, y está bien. El IIAP ya recupera suelos con bioabonos, reconocido por la FAO. CINCIA probó biocarbón en parcelas mineras. ReForest LATAM y Dendra usan drones y satélite.</p>
+    <p>Nuestro lugar: nadie le da a una familia de la Amazonía peruana una herramienta barata y simple para medir y demostrar su recuperación. El IIAP y CINCIA son aliados, no competencia.</p>
+  </template>
+</section>
+
+<section class="act act--pitch" id="modelo" data-sc-act="flow" data-name="Usuario y cliente" data-span="1.8" data-sec="16" data-stops="0.6">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02">Lo usa la familia. Lo paga quien financia la recuperación.</h2>
+      <div class="who" data-q="0.08">
+        <div><h3>Usa</h3><p>El agricultor o la comunidad.</p></div>
+        <div><h3>Paga</h3><ul><li>Estado y programas de recuperación</li><li>ONG y proyectos de carbono</li><li>Mineros en formalización que deben remediar</li><li>Cooperativas</li></ul></div>
+      </div>
+      <h3 class="h4" data-q="0.18">Ingresos</h3>
+      <ul class="income" data-q="0.2">
+        <li>Kit ReVerde por comunidad</li>
+        <li>Suscripción de reportes de verificación</li>
+        <li>Servicio de muestras de mercurio</li>
+        <li>Insumos recomendados, como ReVerde Bio: biocarbón de cáscara de castaña con bacterias nativas (en investigación)</li>
+      </ul>
+    </div>
+  </div>
+  <template class="note">
+    <p>Quien usa ReVerde es la familia o la comunidad. Quien paga es quien financia la recuperación: el Estado, ONG y proyectos de carbono, mineros en formalización que deben remediar, cooperativas.</p>
+    <p>Ganamos con el kit por comunidad, la suscripción de reportes de verificación, el servicio de muestras de mercurio y, más adelante, insumos como ReVerde Bio, que está en investigación.</p>
+  </template>
+</section>
+
+<section class="act act--pitch" id="costos" data-sc-act="flow" data-name="Costos" data-span="1.6" data-sec="12" data-stops="0.6">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02">Lo que cuesta (estimado).</h2>
+      <table class="costs" data-q="0.08">
+        <tbody>
+          <tr><th scope="row">Dispositivo con componentes comunes</th><td>≈ S/ 330 por unidad</td></tr>
+          <tr><th scope="row">Medidor de compactación y sensor de color</th><td>[S/ __]</td></tr>
+          <tr><th scope="row">Imágenes satelitales y datos públicos</th><td>S/ 0</td></tr>
+          <tr><th scope="row">Plataforma</th><td>≈ S/ 200 al año</td></tr>
+          <tr><th scope="row">Análisis de mercurio por muestra</th><td>[S/ __]</td></tr>
+        </tbody>
+      </table>
+      <p class="kicker" data-q="0.2">Un ReVerde cuesta menos que un celular de gama baja.</p>
+    </div>
+  </div>
+  <template class="note">
+    <p>Los costos, estimados: el dispositivo con componentes comunes sale alrededor de 330 soles. Satélite y datos públicos: cero. La plataforma, unos 200 soles al año.</p>
+    <p>Un ReVerde cuesta menos que un celular de gama baja.</p>
+  </template>
+</section>
+
+<section class="act act--pitch" id="impacto" data-sc-act="flow" data-name="Impacto" data-span="1.8" data-sec="16" data-stops="0.6">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02">Lo que vamos a medir.</h2>
+      <ul class="kpis" data-q="0.08">
+        <li>Hectáreas que pasan de rojo a verde</li>
+        <li>% de plantones que sobreviven</li>
+        <li>Mercurio antes y después en zonas de riesgo</li>
+        <li>Familias que vuelven a producir: [N] en el piloto</li>
+      </ul>
+      <dl class="axes" data-q="0.16">
+        <div><dt>Ejes del reto</dt><dd>Biodiversidad · Comunidades Amazónicas</dd></div>
+        <div><dt>ODS 15</dt><dd>Vida de ecosistemas terrestres: suelo y bosque que vuelven.</dd></div>
+        <div><dt>ODS 3</dt><dd>Salud: saber dónde no sembrar alimentos por mercurio.</dd></div>
+        <div><dt>ODS 6</dt><dd>Agua: pozas y suelos que dejan de contaminar.</dd></div>
+      </dl>
+      <ol class="horizon" data-q="0.24">
+        <li><b>Días</b> humedad, compactación</li>
+        <li><b>Semanas</b> plantones</li>
+        <li><b>Meses</b> verde satelital</li>
+        <li><b>Un año o más</b> bosque estable</li>
+      </ol>
+    </div>
+  </div>
+  <template class="note">
+    <p>El impacto se mide en hectáreas que pasan de rojo a verde, en el porcentaje de plantones que sobreviven, en el mercurio antes y después, y en familias que vuelven a producir.</p>
+    <p>Trabajamos en los ejes de Biodiversidad y Comunidades Amazónicas: ODS 15, 3 y 6. Y hay resultados en días, semanas, meses y, para el bosque estable, un año o más.</p>
+  </template>
+</section>
+
+<section class="act act--pitch" id="evidencia" data-sc-act="flow" data-name="Evidencia" data-span="1.5" data-sec="12" data-stops="0.6">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02">Lo que escuchamos, y lo que cambió.</h2>
+      <ul class="evidence" data-q="0.08">
+        <li>[N] entrevistas con [agricultores, ONG, técnicos].</li>
+        <li>«[X] de [N] nos dijeron que [___].»</li>
+        <li>Gracias a eso cambiamos: [texto].</li>
+        <li>Prototipo: [estado actual del prototipo]. El recorrido de arriba es su flujo real.</li>
+      </ul>
+    </div>
+  </div>
+  <template class="note">
+    <p>Hicimos [N] entrevistas con [agricultores, ONG, técnicos]. [X] de [N] nos dijeron que [___]. Por eso cambiamos [texto].</p>
+    <p>El prototipo hoy está en [estado]. Lo que vieron arriba es su flujo.</p>
+  </template>
+</section>
+
+<section class="act act--pitch" id="equipo" data-sc-act="flow" data-name="Equipo" data-span="1.8" data-sec="18" data-stops="0.6">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display team-title" data-q="0.02">Novita Tech</h2>
+      <ul class="team" data-q="0.08">
+        <li><b>Rodrigo Estefanero Palma</b><span>Ingeniería de Sistemas, UNSA</span><span>Desarrollo del dispositivo, la app y la IA</span></li>
+        <li><b>[Nombre]</b><span>[Carrera]</span><span>[Rol y aporte]</span></li>
+        <li><b>[Nombre]</b><span>[Carrera]</span><span>[Rol y aporte]</span></li>
+        <li><b>[Nombre]</b><span>[Carrera]</span><span>[Rol y aporte]</span></li>
+      </ul>
+      <p class="small" data-q="0.16">Ya hicimos: NASA Space Apps Challenge 2026 · Hackathon BIM + IA UNSA 2026 · [otros]. Dedicación: [__] horas por semana.</p>
+      <p class="kicker" data-q="0.22">Dormimos poco y programamos mucho. Ahora queremos sembrar.</p>
+    </div>
+  </div>
+  <template class="note">
+    <p>Somos Novita Tech. Yo soy Rodrigo, de Ingeniería de Sistemas: hago el dispositivo, la app y la IA. [Cada integrante dice su nombre, carrera y su aporte en una frase.]</p>
+    <p>Venimos del NASA Space Apps 2026 y del Hackathon BIM + IA de la UNSA. Le dedicamos [__] horas por semana. Dormimos poco y programamos mucho. Ahora queremos sembrar.</p>
+  </template>
+</section>
+
+<section class="act act--pitch" id="pasos" data-sc-act="flow" data-name="Próximos pasos" data-span="1.5" data-sec="10" data-stops="0.6">
+  <div class="beat">
+    <div class="copy">
+      <h2 class="sc-display h2" data-q="0.02">Listos para un piloto.</h2>
+      <ul class="next" data-q="0.08">
+        <li><b>Piloto</b> de [1] hectárea con [comunidad aliada] en [plazo].</li>
+        <li><b>Aliados a buscar</b> IIAP, CINCIA, laboratorios de la UNSA.</li>
+        <li><b>Recursos</b> [lista].</li>
+        <li><b>Cómo se sostiene</b> el kit y los reportes los paga quien financia la recuperación.</li>
+      </ul>
+    </div>
+  </div>
+  <template class="note">
+    <p>El siguiente paso es un piloto de [1] hectárea con [comunidad aliada] en [plazo], con el IIAP, CINCIA y los laboratorios de la UNSA como aliados.</p>
+  </template>
+</section>
+
+<section class="act act--close" id="cierre" data-sc-act="flow" data-name="Cierre" data-span="1.8" data-sec="10" data-stops="0.98">
+  <div class="beat">
+    <div class="scrim-col" aria-hidden="true"></div>
+    <div class="copy">
+      <h2 class="sc-display close-title" data-q="0.42">Devolvamos el bosque a Madre de Dios, una hectárea a la vez.</h2>
+      <p class="ask" data-q="0.55">Buscamos <b>mentoría</b>, <b>un laboratorio aliado</b> y <b>una comunidad para el piloto</b>.</p>
+      <p class="sign" data-q="0.62"><span class="logo logo--light" data-logo><img src="assets/novita-logo.svg" alt="Novita Tech" onerror="this.parentNode.classList.add('is-missing')"><span class="logo__txt">Novita Tech</span></span> <span>[contacto]</span></p>
+    </div>
+    <footer class="sources" data-q="0.62">
+      <p><b>Fuentes</b> Energiminas (dic. 2025); Mongabay Latam (2026), análisis con MapBiomas Agua; Conservación Amazónica ACCA (2026); IIAP y Minam (gob.pe, 2026); CINCIA (Wake Forest); Lefebvre et al., Forests (2019); GEOCATMIN (INGEMMET); Geobosques (MINAM); Amazon Mining Watch; ReForest LATAM (Forbes Argentina); Dendra (dendra.io).</p>
+      <p>Pantallas de la app: prototipo. Valores entre corchetes: ejemplo o por completar. Color del suelo y nutrientes: estimaciones.</p>
+    </footer>
+  </div>
+  <template class="note">
+    <p>(Mientras la cámara se aleja.) Devolvamos el bosque a Madre de Dios, una hectárea a la vez.</p>
+    <p>Les pedimos tres cosas: mentoría, un laboratorio aliado y una comunidad para el piloto. Gracias.</p>
+  </template>
+</section>
+
+</main>
+
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="scrollcraft.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

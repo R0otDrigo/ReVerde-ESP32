@@ -1,0 +1,5414 @@
+{
+  "doc": {
+    "height": 42660,
+    "vh": 900,
+    "acts": [
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow",
+      "flow"
+    ],
+    "world": null
+  },
+  "report": [
+    {
+      "i": 0,
+      "y": 0,
+      "pct": 0,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "0|0.0|150.0|0.6|0.000|0.00|0.00|0.00|connect0|0.00|0.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 1,
+      "y": 191,
+      "pct": 0,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Novita Tech presenta",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "ReVerde Amazonía",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Recuperamos los suelos que dejó la miner",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Reto Amazonía Viva · ISC 2027 · UNSA",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        }
+      ],
+      "cues": [
+        {
+          "t": "Novita Tech presenta",
+          "o": 1
+        },
+        {
+          "t": "ReVerde Amazonía",
+          "o": 1
+        },
+        {
+          "t": "Recuperamos los suelos que dejó la minería, y ",
+          "o": 1
+        },
+        {
+          "t": "Reto Amazonía Viva · ISC 2027 · UNSA",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "0|0.0|150.0|0.6|0.000|0.00|0.00|0.00|connect0|0.00|0.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 2,
+      "y": 709,
+      "pct": 2,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Novita Tech presenta",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "ReVerde Amazonía",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Recuperamos los suelos que dejó la miner",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Reto Amazonía Viva · ISC 2027 · UNSA",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        }
+      ],
+      "cues": [
+        {
+          "t": "Novita Tech presenta",
+          "o": 1
+        },
+        {
+          "t": "ReVerde Amazonía",
+          "o": 1
+        },
+        {
+          "t": "Recuperamos los suelos que dejó la minería, y ",
+          "o": 1
+        },
+        {
+          "t": "Reto Amazonía Viva · ISC 2027 · UNSA",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "0|10.8|122.6|12.7|0.000|0.00|0.00|0.00|connect0|0.00|0.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 3,
+      "y": 965,
+      "pct": 2,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Novita Tech presenta",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "ReVerde Amazonía",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Recuperamos los suelos que dejó la miner",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Reto Amazonía Viva · ISC 2027 · UNSA",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        }
+      ],
+      "cues": [
+        {
+          "t": "Novita Tech presenta",
+          "o": 1
+        },
+        {
+          "t": "ReVerde Amazonía",
+          "o": 1
+        },
+        {
+          "t": "Recuperamos los suelos que dejó la minería, y ",
+          "o": 1
+        },
+        {
+          "t": "Reto Amazonía Viva · ISC 2027 · UNSA",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "0|45.0|36.0|51.0|0.000|0.00|0.00|0.00|connect0|0.00|0.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 4,
+      "y": 1228,
+      "pct": 3,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "ReVerde Amazonía",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Recuperamos los suelos que dejó la miner",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Reto Amazonía Viva · ISC 2027 · UNSA",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        }
+      ],
+      "cues": [
+        {
+          "t": "ReVerde Amazonía",
+          "o": 1
+        },
+        {
+          "t": "Recuperamos los suelos que dejó la minería, y ",
+          "o": 1
+        },
+        {
+          "t": "Reto Amazonía Viva · ISC 2027 · UNSA",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "0|42.7|33.3|49.0|0.000|0.00|0.00|0.00|connect0|0.00|0.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 5,
+      "y": 1587,
+      "pct": 4,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "0|41.2|31.4|47.6|0.000|0.00|0.00|0.00|connect0|0.00|0.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 6,
+      "y": 1746,
+      "pct": 4,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "0|35.2|24.2|42.2|0.000|0.00|0.00|0.00|connect0|0.00|0.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 7,
+      "y": 2209,
+      "pct": 5,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "El bosque se está volviendo pozas.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "139 mil hectáreas deforestadas por miner",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "El bosque se está volviendo pozas.",
+          "o": 1
+        },
+        {
+          "t": "139 mil hectáreas deforestadas por minería de ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "1|34.7|23.8|41.8|0.000|0.00|0.00|0.00|connect0|0.00|0.13"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 8,
+      "y": 2831,
+      "pct": 7,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "El bosque se está volviendo pozas.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "139 mil hectáreas deforestadas por miner",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Cerca de 13 000 hectáreas de pozas artif",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Más de 500 hectáreas perdidas en la Rese",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "El bosque se está volviendo pozas.",
+          "o": 1
+        },
+        {
+          "t": "139 mil hectáreas deforestadas por minería de ",
+          "o": 1
+        },
+        {
+          "t": "Cerca de 13 000 hectáreas de pozas artificiale",
+          "o": 1
+        },
+        {
+          "t": "Más de 500 hectáreas perdidas en la Reserva Na",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "1|33.9|23.0|41.1|0.000|0.00|0.00|0.00|connect0|0.00|0.41"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 9,
+      "y": 3298,
+      "pct": 8,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "El bosque se está volviendo pozas.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "139 mil hectáreas deforestadas por miner",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Cerca de 13 000 hectáreas de pozas artif",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Más de 500 hectáreas perdidas en la Rese",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Spoiler: el mercurio no se va solo, ni a",
+          "dir": "light-on-dark",
+          "worst": 2.38,
+          "mean": 2.38
+        }
+      ],
+      "cues": [
+        {
+          "t": "El bosque se está volviendo pozas.",
+          "o": 1
+        },
+        {
+          "t": "139 mil hectáreas deforestadas por minería de ",
+          "o": 1
+        },
+        {
+          "t": "Cerca de 13 000 hectáreas de pozas artificiale",
+          "o": 1
+        },
+        {
+          "t": "Más de 500 hectáreas perdidas en la Reserva Na",
+          "o": 1
+        },
+        {
+          "t": "Spoiler: el mercurio no se va solo, ni aunque ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "1|28.6|18.0|36.5|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 10,
+      "y": 3453,
+      "pct": 8,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "139 mil hectáreas deforestadas por miner",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Cerca de 13 000 hectáreas de pozas artif",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Más de 500 hectáreas perdidas en la Rese",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Spoiler: el mercurio no se va solo, ni a",
+          "dir": "light-on-dark",
+          "worst": 2.38,
+          "mean": 2.38
+        }
+      ],
+      "cues": [
+        {
+          "t": "139 mil hectáreas deforestadas por minería de ",
+          "o": 1
+        },
+        {
+          "t": "Cerca de 13 000 hectáreas de pozas artificiale",
+          "o": 1
+        },
+        {
+          "t": "Más de 500 hectáreas perdidas en la Reserva Na",
+          "o": 1
+        },
+        {
+          "t": "Spoiler: el mercurio no se va solo, ni aunque ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "1|27.9|17.9|36.5|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 11,
+      "y": 3851,
+      "pct": 9,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Más de 500 hectáreas perdidas en la Rese",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Spoiler: el mercurio no se va solo, ni a",
+          "dir": "light-on-dark",
+          "worst": 2.38,
+          "mean": 2.38
+        }
+      ],
+      "cues": [
+        {
+          "t": "Más de 500 hectáreas perdidas en la Reserva Na",
+          "o": 1
+        },
+        {
+          "t": "Spoiler: el mercurio no se va solo, ni aunque ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "1|24.0|17.5|36.4|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 12,
+      "y": 4075,
+      "pct": 10,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "1|-5.2|14.5|36.1|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 13,
+      "y": 4404,
+      "pct": 11,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Recuperar la tierra hoy es lento y a cie",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Medir es caro y lento.Resultados en sema",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Recuperar la tierra hoy es lento y a ciegas.",
+          "o": 1
+        },
+        {
+          "t": "Medir es caro y lento.Resultados en semanas. E",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "1|-7.5|14.3|36.1|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 14,
+      "y": 4956,
+      "pct": 12,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Recuperar la tierra hoy es lento y a cie",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Medir es caro y lento.Resultados en sema",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Se siembra sin saber cómo está el suelo.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Nadie puede demostrar si funcionó.«¿Y cr",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Recuperar la tierra hoy es lento y a ciegas.",
+          "o": 1
+        },
+        {
+          "t": "Medir es caro y lento.Resultados en semanas. E",
+          "o": 1
+        },
+        {
+          "t": "Se siembra sin saber cómo está el suelo.Sembra",
+          "o": 1
+        },
+        {
+          "t": "Nadie puede demostrar si funcionó.«¿Y creció?»",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "2|-13.0|13.8|36.0|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 15,
+      "y": 5288,
+      "pct": 13,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Recuperar la tierra hoy es lento y a cie",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Medir es caro y lento.Resultados en sema",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Se siembra sin saber cómo está el suelo.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Nadie puede demostrar si funcionó.«¿Y cr",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Recuperar la tierra hoy es lento y a ciegas.",
+          "o": 1
+        },
+        {
+          "t": "Medir es caro y lento.Resultados en semanas. E",
+          "o": 1
+        },
+        {
+          "t": "Se siembra sin saber cómo está el suelo.Sembra",
+          "o": 1
+        },
+        {
+          "t": "Nadie puede demostrar si funcionó.«¿Y creció?»",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "2|-18.3|15.1|34.2|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 16,
+      "y": 5509,
+      "pct": 13,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Recuperar la tierra hoy es lento y a cie",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Medir es caro y lento.Resultados en sema",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Se siembra sin saber cómo está el suelo.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Nadie puede demostrar si funcionó.«¿Y cr",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Recuperar la tierra hoy es lento y a ciegas.",
+          "o": 1
+        },
+        {
+          "t": "Medir es caro y lento.Resultados en semanas. E",
+          "o": 1
+        },
+        {
+          "t": "Se siembra sin saber cómo está el suelo.Sembra",
+          "o": 1
+        },
+        {
+          "t": "Nadie puede demostrar si funcionó.«¿Y creció?»",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "2|-16.8|16.1|34.7|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 17,
+      "y": 5945,
+      "pct": 14,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "2|14.6|28.3|45.0|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 18,
+      "y": 6062,
+      "pct": 15,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "2|18.8|30.0|46.4|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 19,
+      "y": 6602,
+      "pct": 16,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "El prototipo en uso",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        },
+        {
+          "t": "Una sonda, un botón, tres luces.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Se clava en el suelo y presionas Medir. ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "El prototipo en uso",
+          "o": 1
+        },
+        {
+          "t": "Una sonda, un botón, tres luces.",
+          "o": 1
+        },
+        {
+          "t": "Se clava en el suelo y presionas Medir. Una lu",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "3|42.0|39.0|54.0|0.000|0.00|0.00|0.10|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 20,
+      "y": 7258,
+      "pct": 17,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "El prototipo en uso",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        },
+        {
+          "t": "Una sonda, un botón, tres luces.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Se clava en el suelo y presionas Medir. ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Por dentro: ESP32 con Bluetooth, GPS, se",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "No mide mercurio. Eso lo hace un laborat",
+          "dir": "light-on-dark",
+          "worst": 2.38,
+          "mean": 2.38
+        }
+      ],
+      "cues": [
+        {
+          "t": "El prototipo en uso",
+          "o": 1
+        },
+        {
+          "t": "Una sonda, un botón, tres luces.",
+          "o": 1
+        },
+        {
+          "t": "Se clava en el suelo y presionas Medir. Una lu",
+          "o": 1
+        },
+        {
+          "t": "Por dentro: ESP32 con Bluetooth, GPS, sensor d",
+          "o": 1
+        },
+        {
+          "t": "No mide mercurio. Eso lo hace un laboratorio, ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "3|42.0|39.0|54.0|0.000|0.00|0.00|0.86|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 21,
+      "y": 7794,
+      "pct": 19,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "El prototipo en uso",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        },
+        {
+          "t": "Una sonda, un botón, tres luces.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Se clava en el suelo y presionas Medir. ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Por dentro: ESP32 con Bluetooth, GPS, se",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "No mide mercurio. Eso lo hace un laborat",
+          "dir": "light-on-dark",
+          "worst": 2.38,
+          "mean": 2.38
+        }
+      ],
+      "cues": [
+        {
+          "t": "El prototipo en uso",
+          "o": 1
+        },
+        {
+          "t": "Una sonda, un botón, tres luces.",
+          "o": 1
+        },
+        {
+          "t": "Se clava en el suelo y presionas Medir. Una lu",
+          "o": 1
+        },
+        {
+          "t": "Por dentro: ESP32 con Bluetooth, GPS, sensor d",
+          "o": 1
+        },
+        {
+          "t": "No mide mercurio. Eso lo hace un laboratorio, ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "3|41.5|38.5|53.5|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 22,
+      "y": 7915,
+      "pct": 19,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "El prototipo en uso",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        },
+        {
+          "t": "Una sonda, un botón, tres luces.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Se clava en el suelo y presionas Medir. ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Por dentro: ESP32 con Bluetooth, GPS, se",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "No mide mercurio. Eso lo hace un laborat",
+          "dir": "light-on-dark",
+          "worst": 2.38,
+          "mean": 2.38
+        }
+      ],
+      "cues": [
+        {
+          "t": "El prototipo en uso",
+          "o": 1
+        },
+        {
+          "t": "Una sonda, un botón, tres luces.",
+          "o": 1
+        },
+        {
+          "t": "Se clava en el suelo y presionas Medir. Una lu",
+          "o": 1
+        },
+        {
+          "t": "Por dentro: ESP32 con Bluetooth, GPS, sensor d",
+          "o": 1
+        },
+        {
+          "t": "No mide mercurio. Eso lo hace un laboratorio, ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "3|41.1|38.1|53.1|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 23,
+      "y": 8312,
+      "pct": 20,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Por dentro: ESP32 con Bluetooth, GPS, se",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "No mide mercurio. Eso lo hace un laborat",
+          "dir": "light-on-dark",
+          "worst": 2.38,
+          "mean": 2.38
+        }
+      ],
+      "cues": [
+        {
+          "t": "Por dentro: ESP32 con Bluetooth, GPS, sensor d",
+          "o": 1
+        },
+        {
+          "t": "No mide mercurio. Eso lo hace un laboratorio, ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "3|40.7|37.7|52.7|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 24,
+      "y": 8572,
+      "pct": 21,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "3|39.7|36.7|51.7|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 25,
+      "y": 8831,
+      "pct": 21,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Sin cuentas. Sin contraseñas.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Escaneas el código de tu ReVerde y listo",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Sin cuentas. Sin contraseñas.",
+          "o": 1
+        },
+        {
+          "t": "Escaneas el código de tu ReVerde y listo: se c",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "3|39.3|36.3|51.3|0.000|0.00|0.00|0.00|connect0|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 26,
+      "y": 9349,
+      "pct": 22,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Sin cuentas. Sin contraseñas.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Escaneas el código de tu ReVerde y listo",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "La app funciona sin internet y sincroniz",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Si sabes usar WhatsApp, sabes usar ReVer",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        }
+      ],
+      "cues": [
+        {
+          "t": "Sin cuentas. Sin contraseñas.",
+          "o": 1
+        },
+        {
+          "t": "Escaneas el código de tu ReVerde y listo: se c",
+          "o": 1
+        },
+        {
+          "t": "La app funciona sin internet y sincroniza cuan",
+          "o": 1
+        },
+        {
+          "t": "Si sabes usar WhatsApp, sabes usar ReVerde.",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "4|39.0|36.0|51.0|0.000|0.00|0.00|0.00|connect312|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 27,
+      "y": 9608,
+      "pct": 23,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Sin cuentas. Sin contraseñas.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Escaneas el código de tu ReVerde y listo",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "La app funciona sin internet y sincroniz",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Si sabes usar WhatsApp, sabes usar ReVer",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        }
+      ],
+      "cues": [
+        {
+          "t": "Sin cuentas. Sin contraseñas.",
+          "o": 1
+        },
+        {
+          "t": "Escaneas el código de tu ReVerde y listo: se c",
+          "o": 1
+        },
+        {
+          "t": "La app funciona sin internet y sincroniza cuan",
+          "o": 1
+        },
+        {
+          "t": "Si sabes usar WhatsApp, sabes usar ReVerde.",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "4|39.0|36.0|51.0|0.000|0.00|0.00|0.00|connect344|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 28,
+      "y": 9868,
+      "pct": 24,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Sin cuentas. Sin contraseñas.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Escaneas el código de tu ReVerde y listo",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "La app funciona sin internet y sincroniz",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Si sabes usar WhatsApp, sabes usar ReVer",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        }
+      ],
+      "cues": [
+        {
+          "t": "Sin cuentas. Sin contraseñas.",
+          "o": 1
+        },
+        {
+          "t": "Escaneas el código de tu ReVerde y listo: se c",
+          "o": 1
+        },
+        {
+          "t": "La app funciona sin internet y sincroniza cuan",
+          "o": 1
+        },
+        {
+          "t": "Si sabes usar WhatsApp, sabes usar ReVerde.",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "4|38.8|36.1|50.9|0.000|0.00|0.00|0.00|connect400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 29,
+      "y": 10265,
+      "pct": 25,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "4|29.5|41.8|48.5|0.000|0.00|0.00|0.00|connect400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 30,
+      "y": 10386,
+      "pct": 25,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "4|4.6|57.2|41.7|0.000|0.00|0.00|0.00|connect400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 31,
+      "y": 10922,
+      "pct": 26,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Camina el borde. Ese es tu terreno.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "El GPS dibuja el contorno sobre la image",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Camina el borde. Ese es tu terreno.",
+          "o": 1
+        },
+        {
+          "t": "El GPS dibuja el contorno sobre la imagen sate",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "5|0.2|59.9|40.5|0.000|0.00|0.00|0.00|terrain20|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 32,
+      "y": 11578,
+      "pct": 28,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Camina el borde. Ese es tu terreno.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "El GPS dibuja el contorno sobre la image",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Sin que hagas nada, la app cruza tu terr",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "«Esta zona perdió su bosque en [2019]» G",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Son referencias, no la verdad exacta de ",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        }
+      ],
+      "cues": [
+        {
+          "t": "Camina el borde. Ese es tu terreno.",
+          "o": 1
+        },
+        {
+          "t": "El GPS dibuja el contorno sobre la imagen sate",
+          "o": 1
+        },
+        {
+          "t": "Sin que hagas nada, la app cruza tu terreno co",
+          "o": 1
+        },
+        {
+          "t": "«Esta zona perdió su bosque en [2019]» Geobosq",
+          "o": 1
+        },
+        {
+          "t": "Son referencias, no la verdad exacta de cada m",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "5|1.1|60.6|39.1|0.000|0.00|0.00|0.00|terrain160|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 33,
+      "y": 12154,
+      "pct": 29,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "5|5.8|62.5|33.4|0.000|0.00|0.00|0.00|terrain400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 34,
+      "y": 12235,
+      "pct": 29,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "5|5.7|62.2|33.6|0.000|0.01|0.00|0.00|terrain400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 35,
+      "y": 12892,
+      "pct": 31,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "5|4.3|58.0|36.8|0.000|0.09|0.00|0.00|terrain400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 36,
+      "y": 13052,
+      "pct": 31,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "5|0.1|45.3|46.3|0.000|0.81|0.00|0.00|terrain400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 37,
+      "y": 13951,
+      "pct": 33,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "Fotos, satélite y relieve: tu terreno en 3D.",
+          "o": 0.69
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "6|-1.6|44.1|46.4|0.000|0.99|0.00|0.00|scan44|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 38,
+      "y": 14849,
+      "pct": 36,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Fotos, satélite y relieve: tu terreno en",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Caminas tomando fotos. La app las combin",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Fotos, satélite y relieve: tu terreno en 3D.",
+          "o": 1
+        },
+        {
+          "t": "Caminas tomando fotos. La app las combina con ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "6|4.0|32.4|46.2|0.712|1.00|0.00|0.00|scan262|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 39,
+      "y": 15748,
+      "pct": 38,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Fotos, satélite y relieve: tu terreno en",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Caminas tomando fotos. La app las combin",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Rojo suelo en mal estado Amarillo se pue",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Fotos, satélite y relieve: tu terreno en 3D.",
+          "o": 1
+        },
+        {
+          "t": "Caminas tomando fotos. La app las combina con ",
+          "o": 1
+        },
+        {
+          "t": "Rojo suelo en mal estado Amarillo se puede rec",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "6|16.6|35.1|45.3|0.850|1.00|0.00|0.00|scan294|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 40,
+      "y": 15912,
+      "pct": 38,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Fotos, satélite y relieve: tu terreno en",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Caminas tomando fotos. La app las combin",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Rojo suelo en mal estado Amarillo se pue",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Fotos, satélite y relieve: tu terreno en 3D.",
+          "o": 1
+        },
+        {
+          "t": "Caminas tomando fotos. La app las combina con ",
+          "o": 1
+        },
+        {
+          "t": "Rojo suelo en mal estado Amarillo se puede rec",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "6|12.0|45.0|48.0|1.000|1.00|0.00|0.00|scan393|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 41,
+      "y": 16603,
+      "pct": 40,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "6|12.1|43.5|46.7|1.000|1.00|0.00|0.00|scan400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 42,
+      "y": 16646,
+      "pct": 40,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "6|13.8|17.7|24.8|1.000|1.00|0.00|0.00|scan400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 43,
+      "y": 17294,
+      "pct": 41,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Clavas, presionas, listo.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "La app marca un punto. Caminas hacia él ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Clavas, presionas, listo.",
+          "o": 1
+        },
+        {
+          "t": "La app marca un punto. Caminas hacia él y el c",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "7|14.0|15.1|22.6|1.000|1.00|0.00|0.00|measure16|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 44,
+      "y": 17986,
+      "pct": 43,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Clavas, presionas, listo.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "La app marca un punto. Caminas hacia él ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Clavas el ReVerde y presionas Medir: tre",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Clavas, presionas, listo.",
+          "o": 1
+        },
+        {
+          "t": "La app marca un punto. Caminas hacia él y el c",
+          "o": 1
+        },
+        {
+          "t": "Clavas el ReVerde y presionas Medir: tres puls",
+          "o": 1
+        },
+        {
+          "t": "Los datos viajan al celular. Punto 4 de 12, gu",
+          "o": 0.43
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "7|10.0|8.1|15.9|1.000|1.00|0.00|0.00|measure151|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 45,
+      "y": 18590,
+      "pct": 45,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Clavas, presionas, listo.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "La app marca un punto. Caminas hacia él ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Clavas el ReVerde y presionas Medir: tre",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Los datos viajan al celular. Punto 4 de ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Clavas, presionas, listo.",
+          "o": 1
+        },
+        {
+          "t": "La app marca un punto. Caminas hacia él y el c",
+          "o": 1
+        },
+        {
+          "t": "Clavas el ReVerde y presionas Medir: tres puls",
+          "o": 1
+        },
+        {
+          "t": "Los datos viajan al celular. Punto 4 de 12, gu",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "7|12.1|9.8|18.9|1.000|1.00|0.00|0.00|measure308|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 46,
+      "y": 18677,
+      "pct": 45,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Clavas, presionas, listo.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "La app marca un punto. Caminas hacia él ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Clavas el ReVerde y presionas Medir: tre",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Los datos viajan al celular. Punto 4 de ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Clavas, presionas, listo.",
+          "o": 1
+        },
+        {
+          "t": "La app marca un punto. Caminas hacia él y el c",
+          "o": 1
+        },
+        {
+          "t": "Clavas el ReVerde y presionas Medir: tres puls",
+          "o": 1
+        },
+        {
+          "t": "Los datos viajan al celular. Punto 4 de 12, gu",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "7|12.6|10.5|19.9|1.000|1.00|0.00|0.00|measure400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 47,
+      "y": 19074,
+      "pct": 46,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Los datos viajan al celular. Punto 4 de ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Clavas el ReVerde y presionas Medir: tres puls",
+          "o": 1
+        },
+        {
+          "t": "Los datos viajan al celular. Punto 4 de 12, gu",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "7|12.9|11.5|21.1|1.000|1.00|0.00|0.00|measure400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 48,
+      "y": 19368,
+      "pct": 46,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "7|15.3|18.9|29.9|1.000|1.00|0.00|0.00|measure400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 49,
+      "y": 19558,
+      "pct": 47,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Cuando hay señal, sube solo.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Cuando hay señal, sube solo.",
+          "o": 1
+        },
+        {
+          "t": "Las mediciones viajan a la nube y se vuelven g",
+          "o": 0.28
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "7|16.7|23.0|34.8|1.000|1.00|0.00|0.00|measure400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 50,
+      "y": 20042,
+      "pct": 48,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Cuando hay señal, sube solo.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Las mediciones viajan a la nube y se vue",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Cuando hay señal, sube solo.",
+          "o": 1
+        },
+        {
+          "t": "Las mediciones viajan a la nube y se vuelven g",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "8|17.0|24.0|36.0|1.000|1.00|0.00|0.00|sync131|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 51,
+      "y": 20225,
+      "pct": 48,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Cuando hay señal, sube solo.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Las mediciones viajan a la nube y se vue",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Cuando hay señal, sube solo.",
+          "o": 1
+        },
+        {
+          "t": "Las mediciones viajan a la nube y se vuelven g",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "8|16.6|25.2|35.4|1.000|1.00|0.00|0.00|sync352|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 52,
+      "y": 20526,
+      "pct": 49,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Cuando hay señal, sube solo.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Las mediciones viajan a la nube y se vue",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Cuando hay señal, sube solo.",
+          "o": 1
+        },
+        {
+          "t": "Las mediciones viajan a la nube y se vuelven g",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "8|14.3|31.1|32.4|1.000|1.00|0.00|0.00|sync400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 53,
+      "y": 20847,
+      "pct": 50,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "8|6.3|52.2|21.9|1.000|1.00|0.00|0.00|sync400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 54,
+      "y": 21010,
+      "pct": 50,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "8|0.4|67.9|14.1|1.000|1.00|0.00|0.00|sync400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 55,
+      "y": 21469,
+      "pct": 51,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Tu terreno, en tres colores.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Estado de hoy Qué tan rápido se recupera",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Donde no hay mediciones cerca, el mapa s",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Tu terreno, en tres colores.",
+          "o": 1
+        },
+        {
+          "t": "Estado de hoy Qué tan rápido se recupera Relie",
+          "o": 1
+        },
+        {
+          "t": "Donde no hay mediciones cerca, el mapa se ve r",
+          "o": 0.98
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "9|0.1|68.8|13.6|1.000|1.00|0.00|0.00|map180|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 56,
+      "y": 22091,
+      "pct": 53,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Tu terreno, en tres colores.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Estado de hoy Qué tan rápido se recupera",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Donde no hay mediciones cerca, el mapa s",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Como el antes y después de un gimnasio, ",
+          "dir": "light-on-dark",
+          "worst": 2.38,
+          "mean": 2.38
+        }
+      ],
+      "cues": [
+        {
+          "t": "Tu terreno, en tres colores.",
+          "o": 1
+        },
+        {
+          "t": "Estado de hoy Qué tan rápido se recupera Relie",
+          "o": 1
+        },
+        {
+          "t": "Donde no hay mediciones cerca, el mapa se ve r",
+          "o": 1
+        },
+        {
+          "t": "Como el antes y después de un gimnasio, pero d",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "9|-13.1|53.9|20.1|1.000|1.00|0.00|0.00|map2842|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 57,
+      "y": 22572,
+      "pct": 54,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Tu terreno, en tres colores.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Estado de hoy Qué tan rápido se recupera",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Donde no hay mediciones cerca, el mapa s",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Como el antes y después de un gimnasio, ",
+          "dir": "light-on-dark",
+          "worst": 2.38,
+          "mean": 2.38
+        }
+      ],
+      "cues": [
+        {
+          "t": "Tu terreno, en tres colores.",
+          "o": 1
+        },
+        {
+          "t": "Estado de hoy Qué tan rápido se recupera Relie",
+          "o": 1
+        },
+        {
+          "t": "Donde no hay mediciones cerca, el mapa se ve r",
+          "o": 1
+        },
+        {
+          "t": "Como el antes y después de un gimnasio, pero d",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "9|-38.1|25.1|32.5|1.000|1.00|0.00|0.00|map3222|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 58,
+      "y": 22713,
+      "pct": 54,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Tu terreno, en tres colores.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Estado de hoy Qué tan rápido se recupera",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Donde no hay mediciones cerca, el mapa s",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Como el antes y después de un gimnasio, ",
+          "dir": "light-on-dark",
+          "worst": 2.38,
+          "mean": 2.38
+        }
+      ],
+      "cues": [
+        {
+          "t": "Tu terreno, en tres colores.",
+          "o": 1
+        },
+        {
+          "t": "Estado de hoy Qué tan rápido se recupera Relie",
+          "o": 1
+        },
+        {
+          "t": "Donde no hay mediciones cerca, el mapa se ve r",
+          "o": 1
+        },
+        {
+          "t": "Como el antes y después de un gimnasio, pero d",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "9|-37.7|23.8|32.2|1.000|1.00|0.00|0.00|map4002|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 59,
+      "y": 23263,
+      "pct": 56,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "9|-31.4|22.8|28.3|1.000|1.00|0.00|0.00|map4002|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 60,
+      "y": 23335,
+      "pct": 56,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "9|-13.9|19.9|17.5|1.000|1.00|0.00|0.00|map4002|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 61,
+      "y": 23954,
+      "pct": 57,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Qué hacer esta semana.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Una tarjeta por zona, en palabras simple",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Qué hacer esta semana.",
+          "o": 1
+        },
+        {
+          "t": "Una tarjeta por zona, en palabras simples, con",
+          "o": 1
+        },
+        {
+          "t": "Qué plantar y dónde: en zonas amarillas, pione",
+          "o": 0.03
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "10|-11.7|19.5|16.1|1.000|1.00|0.00|0.00|todo20|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 62,
+      "y": 24646,
+      "pct": 59,
+      "settled": true,
+      "contrast": [],
+      "cues": [
+        {
+          "t": "Qué hacer esta semana.",
+          "o": 0.03
+        },
+        {
+          "t": "Una tarjeta por zona, en palabras simples, con",
+          "o": 0.04
+        },
+        {
+          "t": "Qué plantar y dónde: en zonas amarillas, pione",
+          "o": 0.03
+        },
+        {
+          "t": "Una foto del plantón y la app te dice si está ",
+          "o": 0.04
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "10|-23.1|25.5|29.6|1.000|1.00|0.00|0.00|todo161|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 63,
+      "y": 25258,
+      "pct": 60,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "La IA, sin tecnicismos.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Desde el día uno: reglas validadas por e",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Empezamos con reglas de expertos y la IA",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        }
+      ],
+      "cues": [
+        {
+          "t": "La IA, sin tecnicismos.",
+          "o": 1
+        },
+        {
+          "t": "Desde el día uno: reglas validadas por experto",
+          "o": 1
+        },
+        {
+          "t": "Empezamos con reglas de expertos y la IA apren",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "10|-26.0|27.0|33.0|1.000|1.00|0.00|0.00|todo311|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 64,
+      "y": 25337,
+      "pct": 61,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "La IA, sin tecnicismos.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Desde el día uno: reglas validadas por e",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Empezamos con reglas de expertos y la IA",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        }
+      ],
+      "cues": [
+        {
+          "t": "La IA, sin tecnicismos.",
+          "o": 1
+        },
+        {
+          "t": "Desde el día uno: reglas validadas por experto",
+          "o": 1
+        },
+        {
+          "t": "Empezamos con reglas de expertos y la IA apren",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "10|-24.8|26.7|32.4|1.000|1.00|0.00|0.00|todo400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 65,
+      "y": 25811,
+      "pct": 62,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Empezamos con reglas de expertos y la IA",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        }
+      ],
+      "cues": [
+        {
+          "t": "Empezamos con reglas de expertos y la IA apren",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "10|-20.0|25.4|30.3|1.000|1.00|0.00|0.00|todo400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 66,
+      "y": 26028,
+      "pct": 62,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "10|11.1|16.9|16.1|1.000|1.00|0.00|0.00|todo400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 67,
+      "y": 26364,
+      "pct": 63,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "El mercurio se mide en laboratorio.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "ReVerde no mide mercurio. En la zona más",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "El mercurio se mide en laboratorio.",
+          "o": 1
+        },
+        {
+          "t": "ReVerde no mide mercurio. En la zona más cerca",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "11|21.3|14.1|11.5|1.000|1.00|0.00|0.00|mercury5|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 68,
+      "y": 26916,
+      "pct": 64,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "El mercurio se mide en laboratorio.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "ReVerde no mide mercurio. En la zona más",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Días después, el resultado del laborator",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "El mercurio se mide en laboratorio.",
+          "o": 1
+        },
+        {
+          "t": "ReVerde no mide mercurio. En la zona más cerca",
+          "o": 1
+        },
+        {
+          "t": "Días después, el resultado del laboratorio lle",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "11|23.5|13.5|10.5|1.000|1.00|0.00|0.00|mercury145|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 69,
+      "y": 27245,
+      "pct": 65,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "El mercurio se mide en laboratorio.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "ReVerde no mide mercurio. En la zona más",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Días después, el resultado del laborator",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "El mercurio se mide en laboratorio.",
+          "o": 1
+        },
+        {
+          "t": "ReVerde no mide mercurio. En la zona más cerca",
+          "o": 1
+        },
+        {
+          "t": "Días después, el resultado del laboratorio lle",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "11|23.5|13.5|10.5|1.000|1.00|0.00|0.00|mercury333|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 70,
+      "y": 27469,
+      "pct": 66,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "El mercurio se mide en laboratorio.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "ReVerde no mide mercurio. En la zona más",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Días después, el resultado del laborator",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "El mercurio se mide en laboratorio.",
+          "o": 1
+        },
+        {
+          "t": "ReVerde no mide mercurio. En la zona más cerca",
+          "o": 1
+        },
+        {
+          "t": "Días después, el resultado del laboratorio lle",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "11|24.1|14.1|11.7|1.000|1.00|0.00|0.00|mercury400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 71,
+      "y": 27867,
+      "pct": 67,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "11|37.6|28.6|39.2|1.000|1.00|0.00|0.00|mercury400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 72,
+      "y": 28022,
+      "pct": 67,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "11|38.3|29.2|40.5|1.000|1.00|0.00|0.00|mercury400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 73,
+      "y": 28489,
+      "pct": 68,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Cada 15 días, el mapa cambia.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "La app te recuerda volver a medir, y la ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Cada 15 días, el mapa cambia.",
+          "o": 1
+        },
+        {
+          "t": "La app te recuerda volver a medir, y la línea ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "12|34.2|30.0|41.8|1.000|1.00|0.04|0.00|time114|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 74,
+      "y": 29111,
+      "pct": 70,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Cada 15 días, el mapa cambia.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "La app te recuerda volver a medir, y la ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Con un botón, el reporte técnico (número",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Cada 15 días, el mapa cambia.",
+          "o": 1
+        },
+        {
+          "t": "La app te recuerda volver a medir, y la línea ",
+          "o": 1
+        },
+        {
+          "t": "Con un botón, el reporte técnico (números, mar",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "12|23.8|30.0|41.4|1.000|1.00|0.19|0.00|time157|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 75,
+      "y": 29570,
+      "pct": 71,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Cada 15 días, el mapa cambia.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "La app te recuerda volver a medir, y la ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Con un botón, el reporte técnico (número",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Cada 15 días, el mapa cambia.",
+          "o": 1
+        },
+        {
+          "t": "La app te recuerda volver a medir, y la línea ",
+          "o": 1
+        },
+        {
+          "t": "Con un botón, el reporte técnico (números, mar",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "12|-38.9|30.0|39.1|1.000|1.00|0.99|0.00|time319|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 76,
+      "y": 29733,
+      "pct": 71,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Cada 15 días, el mapa cambia.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "La app te recuerda volver a medir, y la ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Con un botón, el reporte técnico (número",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Cada 15 días, el mapa cambia.",
+          "o": 1
+        },
+        {
+          "t": "La app te recuerda volver a medir, y la línea ",
+          "o": 1
+        },
+        {
+          "t": "Con un botón, el reporte técnico (números, mar",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "12|-39.2|30.0|41.7|1.000|1.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 77,
+      "y": 30054,
+      "pct": 72,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Con un botón, el reporte técnico (número",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Con un botón, el reporte técnico (números, mar",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "12|46.4|30.9|31.5|1.000|1.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 78,
+      "y": 30355,
+      "pct": 73,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "12|19.8|39.4|44.9|1.000|1.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 79,
+      "y": 30538,
+      "pct": 73,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "El pitch",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        },
+        {
+          "t": "No empezamos de cero.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "IIAP (Minam)Recupera suelos dañados por ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "El pitch",
+          "o": 1
+        },
+        {
+          "t": "No empezamos de cero.",
+          "o": 1
+        },
+        {
+          "t": "IIAP (Minam)Recupera suelos dañados por minerí",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "12|-46.4|44.4|20.1|1.000|1.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 80,
+      "y": 31022,
+      "pct": 74,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "El pitch",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        },
+        {
+          "t": "No empezamos de cero.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "IIAP (Minam)Recupera suelos dañados por ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Nuestro lugar: nadie le da a una familia",
+          "dir": "own-fill",
+          "worst": 13.55,
+          "mean": 13.55
+        }
+      ],
+      "cues": [
+        {
+          "t": "El pitch",
+          "o": 1
+        },
+        {
+          "t": "No empezamos de cero.",
+          "o": 1
+        },
+        {
+          "t": "IIAP (Minam)Recupera suelos dañados por minerí",
+          "o": 1
+        },
+        {
+          "t": "Nuestro lugar: nadie le da a una familia o com",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "13|23.4|45.0|45.3|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 81,
+      "y": 31190,
+      "pct": 75,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "El pitch",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        },
+        {
+          "t": "No empezamos de cero.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "IIAP (Minam)Recupera suelos dañados por ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Nuestro lugar: nadie le da a una familia",
+          "dir": "own-fill",
+          "worst": 13.55,
+          "mean": 13.55
+        }
+      ],
+      "cues": [
+        {
+          "t": "El pitch",
+          "o": 1
+        },
+        {
+          "t": "No empezamos de cero.",
+          "o": 1
+        },
+        {
+          "t": "IIAP (Minam)Recupera suelos dañados por minerí",
+          "o": 1
+        },
+        {
+          "t": "Nuestro lugar: nadie le da a una familia o com",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "13|39.3|45.0|32.5|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 82,
+      "y": 31506,
+      "pct": 75,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "IIAP (Minam)Recupera suelos dañados por ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Nuestro lugar: nadie le da a una familia",
+          "dir": "own-fill",
+          "worst": 13.55,
+          "mean": 13.55
+        }
+      ],
+      "cues": [
+        {
+          "t": "IIAP (Minam)Recupera suelos dañados por minerí",
+          "o": 1
+        },
+        {
+          "t": "Nuestro lugar: nadie le da a una familia o com",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "13|47.8|45.0|17.8|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 83,
+      "y": 31674,
+      "pct": 76,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "IIAP (Minam)Recupera suelos dañados por ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Nuestro lugar: nadie le da a una familia",
+          "dir": "own-fill",
+          "worst": 13.55,
+          "mean": 13.55
+        }
+      ],
+      "cues": [
+        {
+          "t": "IIAP (Minam)Recupera suelos dañados por minerí",
+          "o": 1
+        },
+        {
+          "t": "Nuestro lugar: nadie le da a una familia o com",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "13|51.0|45.0|-0.2|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 84,
+      "y": 31990,
+      "pct": 77,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "13|48.0|45.0|-17.1|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 85,
+      "y": 32158,
+      "pct": 77,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Lo usa la familia. Lo paga quien financi",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "UsaEl agricultor o la comunidad. PagaEst",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Lo usa la familia. Lo paga quien financia la r",
+          "o": 1
+        },
+        {
+          "t": "UsaEl agricultor o la comunidad. PagaEstado y ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "13|39.0|45.0|-32.9|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 86,
+      "y": 32642,
+      "pct": 78,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Lo usa la familia. Lo paga quien financi",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "UsaEl agricultor o la comunidad. PagaEst",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Ingresos",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "Kit ReVerde por comunidad Suscripción de",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Lo usa la familia. Lo paga quien financia la r",
+          "o": 1
+        },
+        {
+          "t": "UsaEl agricultor o la comunidad. PagaEstado y ",
+          "o": 1
+        },
+        {
+          "t": "Ingresos",
+          "o": 1
+        },
+        {
+          "t": "Kit ReVerde por comunidad Suscripción de repor",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "14|25.3|45.0|-44.3|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 87,
+      "y": 32807,
+      "pct": 79,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Lo usa la familia. Lo paga quien financi",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "UsaEl agricultor o la comunidad. PagaEst",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Ingresos",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "Kit ReVerde por comunidad Suscripción de",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Lo usa la familia. Lo paga quien financia la r",
+          "o": 1
+        },
+        {
+          "t": "UsaEl agricultor o la comunidad. PagaEstado y ",
+          "o": 1
+        },
+        {
+          "t": "Ingresos",
+          "o": 1
+        },
+        {
+          "t": "Kit ReVerde por comunidad Suscripción de repor",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "14|6.8|45.1|-50.5|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 88,
+      "y": 33126,
+      "pct": 79,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "UsaEl agricultor o la comunidad. PagaEst",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Ingresos",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "Kit ReVerde por comunidad Suscripción de",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "UsaEl agricultor o la comunidad. PagaEstado y ",
+          "o": 1
+        },
+        {
+          "t": "Ingresos",
+          "o": 1
+        },
+        {
+          "t": "Kit ReVerde por comunidad Suscripción de repor",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "14|-10.7|45.1|-49.9|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 89,
+      "y": 33256,
+      "pct": 80,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "UsaEl agricultor o la comunidad. PagaEst",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Ingresos",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "Kit ReVerde por comunidad Suscripción de",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "UsaEl agricultor o la comunidad. PagaEstado y ",
+          "o": 1
+        },
+        {
+          "t": "Ingresos",
+          "o": 1
+        },
+        {
+          "t": "Kit ReVerde por comunidad Suscripción de repor",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "14|-28.8|45.2|-42.1|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 90,
+      "y": 33610,
+      "pct": 80,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "14|-41.8|45.2|-29.3|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 91,
+      "y": 33705,
+      "pct": 81,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Lo que cuesta (estimado).",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Lo que cuesta (estimado).",
+          "o": 0.97
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "14|-49.6|45.3|-11.7|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 92,
+      "y": 34155,
+      "pct": 82,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Lo que cuesta (estimado).",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Dispositivo con componentes comunes≈ S/ ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Un ReVerde cuesta menos que un celular d",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        }
+      ],
+      "cues": [
+        {
+          "t": "Lo que cuesta (estimado).",
+          "o": 1
+        },
+        {
+          "t": "Dispositivo con componentes comunes≈ S/ 330 po",
+          "o": 1
+        },
+        {
+          "t": "Un ReVerde cuesta menos que un celular de gama",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "15|-50.6|45.3|6.5|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 93,
+      "y": 34250,
+      "pct": 82,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Lo que cuesta (estimado).",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Dispositivo con componentes comunes≈ S/ ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Un ReVerde cuesta menos que un celular d",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        }
+      ],
+      "cues": [
+        {
+          "t": "Lo que cuesta (estimado).",
+          "o": 1
+        },
+        {
+          "t": "Dispositivo con componentes comunes≈ S/ 330 po",
+          "o": 1
+        },
+        {
+          "t": "Un ReVerde cuesta menos que un celular de gama",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "15|-43.7|45.5|26.2|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 94,
+      "y": 34604,
+      "pct": 83,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Dispositivo con componentes comunes≈ S/ ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Un ReVerde cuesta menos que un celular d",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        }
+      ],
+      "cues": [
+        {
+          "t": "Dispositivo con componentes comunes≈ S/ 330 po",
+          "o": 1
+        },
+        {
+          "t": "Un ReVerde cuesta menos que un celular de gama",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "15|-31.5|45.5|40.1|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 95,
+      "y": 34734,
+      "pct": 83,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Dispositivo con componentes comunes≈ S/ ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Un ReVerde cuesta menos que un celular d",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        }
+      ],
+      "cues": [
+        {
+          "t": "Dispositivo con componentes comunes≈ S/ 330 po",
+          "o": 1
+        },
+        {
+          "t": "Un ReVerde cuesta menos que un celular de gama",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "15|-14.4|45.7|48.9|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 96,
+      "y": 35053,
+      "pct": 84,
+      "settled": false,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "15|13.9|45.7|49.1|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 97,
+      "y": 35218,
+      "pct": 84,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Lo que vamos a medir.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Hectáreas que pasan de rojo a verde % de",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Lo que vamos a medir.",
+          "o": 1
+        },
+        {
+          "t": "Hectáreas que pasan de rojo a verde % de plant",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "15|29.5|45.9|41.6|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 98,
+      "y": 35702,
+      "pct": 85,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Lo que vamos a medir.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Hectáreas que pasan de rojo a verde % de",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Ejes del retoBiodiversidad · Comunidades",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Días humedad, compactación Semanas plant",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Lo que vamos a medir.",
+          "o": 1
+        },
+        {
+          "t": "Hectáreas que pasan de rojo a verde % de plant",
+          "o": 1
+        },
+        {
+          "t": "Ejes del retoBiodiversidad · Comunidades Amazó",
+          "o": 1
+        },
+        {
+          "t": "Días humedad, compactación Semanas plantones M",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "16|43.0|46.1|27.4|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 99,
+      "y": 35865,
+      "pct": 86,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Lo que vamos a medir.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Hectáreas que pasan de rojo a verde % de",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Ejes del retoBiodiversidad · Comunidades",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Días humedad, compactación Semanas plant",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Lo que vamos a medir.",
+          "o": 1
+        },
+        {
+          "t": "Hectáreas que pasan de rojo a verde % de plant",
+          "o": 1
+        },
+        {
+          "t": "Ejes del retoBiodiversidad · Comunidades Amazó",
+          "o": 1
+        },
+        {
+          "t": "Días humedad, compactación Semanas plantones M",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "16|50.2|46.4|9.1|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 100,
+      "y": 36186,
+      "pct": 87,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Hectáreas que pasan de rojo a verde % de",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Ejes del retoBiodiversidad · Comunidades",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Días humedad, compactación Semanas plant",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Hectáreas que pasan de rojo a verde % de plant",
+          "o": 1
+        },
+        {
+          "t": "Ejes del retoBiodiversidad · Comunidades Amazó",
+          "o": 1
+        },
+        {
+          "t": "Días humedad, compactación Semanas plantones M",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "16|50.3|46.6|-8.2|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 101,
+      "y": 36297,
+      "pct": 87,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Ejes del retoBiodiversidad · Comunidades",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Días humedad, compactación Semanas plant",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Ejes del retoBiodiversidad · Comunidades Amazó",
+          "o": 1
+        },
+        {
+          "t": "Días humedad, compactación Semanas plantones M",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "16|44.7|46.8|-24.5|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 102,
+      "y": 36670,
+      "pct": 88,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "16|34.4|46.9|-37.7|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 103,
+      "y": 36729,
+      "pct": 88,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "16|20.0|47.1|-46.9|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 104,
+      "y": 37161,
+      "pct": 89,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Lo que escuchamos, y lo que cambió.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "[N] entrevistas con [agricultores, ONG, ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Lo que escuchamos, y lo que cambió.",
+          "o": 1
+        },
+        {
+          "t": "[N] entrevistas con [agricultores, ONG, técnic",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "17|4.8|47.2|-50.8|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 105,
+      "y": 37220,
+      "pct": 89,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Lo que escuchamos, y lo que cambió.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "[N] entrevistas con [agricultores, ONG, ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Lo que escuchamos, y lo que cambió.",
+          "o": 1
+        },
+        {
+          "t": "[N] entrevistas con [agricultores, ONG, técnic",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "17|-11.6|47.4|-49.7|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 106,
+      "y": 37593,
+      "pct": 90,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "[N] entrevistas con [agricultores, ONG, ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "[N] entrevistas con [agricultores, ONG, técnic",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "17|-26.1|47.4|-43.8|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 107,
+      "y": 37704,
+      "pct": 90,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "[N] entrevistas con [agricultores, ONG, ",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "[N] entrevistas con [agricultores, ONG, técnic",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "17|-38.7|47.6|-33.2|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 108,
+      "y": 38025,
+      "pct": 91,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "17|-47.4|47.7|-18.8|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 109,
+      "y": 38188,
+      "pct": 91,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Novita Tech",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Rodrigo Estefanero PalmaIngeniería de Si",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Novita Tech",
+          "o": 1
+        },
+        {
+          "t": "Rodrigo Estefanero PalmaIngeniería de Sistemas",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "17|-50.8|47.7|-4.1|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 110,
+      "y": 38672,
+      "pct": 93,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Novita Tech",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Rodrigo Estefanero PalmaIngeniería de Si",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Ya hicimos: NASA Space Apps Challenge 20",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "Dormimos poco y programamos mucho. Ahora",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        }
+      ],
+      "cues": [
+        {
+          "t": "Novita Tech",
+          "o": 1
+        },
+        {
+          "t": "Rodrigo Estefanero PalmaIngeniería de Sistemas",
+          "o": 1
+        },
+        {
+          "t": "Ya hicimos: NASA Space Apps Challenge 2026 · H",
+          "o": 1
+        },
+        {
+          "t": "Dormimos poco y programamos mucho. Ahora quere",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "18|-48.2|47.8|16.5|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 111,
+      "y": 38835,
+      "pct": 93,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Novita Tech",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Rodrigo Estefanero PalmaIngeniería de Si",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Ya hicimos: NASA Space Apps Challenge 20",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "Dormimos poco y programamos mucho. Ahora",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        }
+      ],
+      "cues": [
+        {
+          "t": "Novita Tech",
+          "o": 1
+        },
+        {
+          "t": "Rodrigo Estefanero PalmaIngeniería de Sistemas",
+          "o": 1
+        },
+        {
+          "t": "Ya hicimos: NASA Space Apps Challenge 2026 · H",
+          "o": 1
+        },
+        {
+          "t": "Dormimos poco y programamos mucho. Ahora quere",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "18|-41.4|47.9|29.8|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 112,
+      "y": 39156,
+      "pct": 94,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Rodrigo Estefanero PalmaIngeniería de Si",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Ya hicimos: NASA Space Apps Challenge 20",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "Dormimos poco y programamos mucho. Ahora",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        }
+      ],
+      "cues": [
+        {
+          "t": "Rodrigo Estefanero PalmaIngeniería de Sistemas",
+          "o": 1
+        },
+        {
+          "t": "Ya hicimos: NASA Space Apps Challenge 2026 · H",
+          "o": 1
+        },
+        {
+          "t": "Dormimos poco y programamos mucho. Ahora quere",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "18|-30.1|47.9|41.2|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 113,
+      "y": 39267,
+      "pct": 94,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Rodrigo Estefanero PalmaIngeniería de Si",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Ya hicimos: NASA Space Apps Challenge 20",
+          "dir": "light-on-dark",
+          "worst": 1.96,
+          "mean": 1.96
+        },
+        {
+          "t": "Dormimos poco y programamos mucho. Ahora",
+          "dir": "light-on-dark",
+          "worst": 3.03,
+          "mean": 3.03
+        }
+      ],
+      "cues": [
+        {
+          "t": "Rodrigo Estefanero PalmaIngeniería de Sistemas",
+          "o": 1
+        },
+        {
+          "t": "Ya hicimos: NASA Space Apps Challenge 2026 · H",
+          "o": 1
+        },
+        {
+          "t": "Dormimos poco y programamos mucho. Ahora quere",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "18|-15.2|47.9|48.7|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 114,
+      "y": 39640,
+      "pct": 95,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "18|1.3|48.0|51.0|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 115,
+      "y": 39699,
+      "pct": 95,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "19|15.6|48.0|48.6|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 116,
+      "y": 40131,
+      "pct": 96,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Listos para un piloto.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Piloto de [1] hectárea con [comunidad al",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Listos para un piloto.",
+          "o": 1
+        },
+        {
+          "t": "Piloto de [1] hectárea con [comunidad aliada] ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "19|31.0|48.0|40.5|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 117,
+      "y": 40190,
+      "pct": 96,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Listos para un piloto.",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        },
+        {
+          "t": "Piloto de [1] hectárea con [comunidad al",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Listos para un piloto.",
+          "o": 1
+        },
+        {
+          "t": "Piloto de [1] hectárea con [comunidad aliada] ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "19|43.6|48.0|26.5|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 118,
+      "y": 40563,
+      "pct": 97,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Piloto de [1] hectárea con [comunidad al",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Piloto de [1] hectárea con [comunidad aliada] ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "19|49.0|48.0|14.1|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 119,
+      "y": 40674,
+      "pct": 97,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Piloto de [1] hectárea con [comunidad al",
+          "dir": "dark-on-light",
+          "worst": 1,
+          "mean": 1
+        }
+      ],
+      "cues": [
+        {
+          "t": "Piloto de [1] hectárea con [comunidad aliada] ",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "19|51.0|48.0|-0.6|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 120,
+      "y": 40995,
+      "pct": 98,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "19|49.0|48.0|-14.0|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 121,
+      "y": 41158,
+      "pct": 99,
+      "settled": true,
+      "contrast": [],
+      "cues": [],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "19|43.0|48.0|-27.4|1.000|0.00|1.00|0.00|time400|0.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 122,
+      "y": 41642,
+      "pct": 100,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Devolvamos el bosque a Madre de Dios, un",
+          "dir": "light-on-dark",
+          "worst": 14.65,
+          "mean": 15.44
+        },
+        {
+          "t": "Buscamos mentoría, un laboratorio aliado",
+          "dir": "light-on-dark",
+          "worst": 15.22,
+          "mean": 15.57
+        },
+        {
+          "t": "Novita Tech [contacto]",
+          "dir": "light-on-dark",
+          "worst": 14.65,
+          "mean": 15.42
+        },
+        {
+          "t": "Fuentes Energiminas (dic. 2025); Mongaba",
+          "dir": "light-on-dark",
+          "worst": 10.91,
+          "mean": 11.84
+        }
+      ],
+      "cues": [
+        {
+          "t": "Devolvamos el bosque a Madre de Dios, una hect",
+          "o": 1
+        },
+        {
+          "t": "Buscamos mentoría, un laboratorio aliado y una",
+          "o": 1
+        },
+        {
+          "t": "Novita Tech [contacto]",
+          "o": 1
+        },
+        {
+          "t": "Fuentes Energiminas (dic. 2025); Mongabay Lata",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "20|0.0|80.2|36.5|1.000|0.00|1.00|0.00|time400|1.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    },
+    {
+      "i": 123,
+      "y": 41760,
+      "pct": 100,
+      "settled": true,
+      "contrast": [
+        {
+          "t": "Devolvamos el bosque a Madre de Dios, un",
+          "dir": "light-on-dark",
+          "worst": 14.65,
+          "mean": 15.44
+        },
+        {
+          "t": "Buscamos mentoría, un laboratorio aliado",
+          "dir": "light-on-dark",
+          "worst": 15.22,
+          "mean": 15.57
+        },
+        {
+          "t": "Novita Tech [contacto]",
+          "dir": "light-on-dark",
+          "worst": 14.65,
+          "mean": 15.42
+        },
+        {
+          "t": "Fuentes Energiminas (dic. 2025); Mongaba",
+          "dir": "light-on-dark",
+          "worst": 10.91,
+          "mean": 11.84
+        }
+      ],
+      "cues": [
+        {
+          "t": "Devolvamos el bosque a Madre de Dios, una hect",
+          "o": 1
+        },
+        {
+          "t": "Buscamos mentoría, un laboratorio aliado y una",
+          "o": 1
+        },
+        {
+          "t": "Novita Tech [contacto]",
+          "o": 1
+        },
+        {
+          "t": "Fuentes Energiminas (dic. 2025); Mongabay Lata",
+          "o": 1
+        }
+      ],
+      "clips": [],
+      "rails": [],
+      "wipes": [],
+      "act": "flow",
+      "stages": [],
+      "segs": [],
+      "custom": [
+        "20|0.0|160.0|0.6|1.000|0.00|1.00|0.00|time400|1.00|1.00"
+      ],
+      "customHold": false,
+      "seg": null,
+      "segp": null,
+      "bg": "#F5F1E8"
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (Not Found)"
+  ],
+  "failed": []
+}
