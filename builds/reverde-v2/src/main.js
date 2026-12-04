@@ -442,4 +442,4 @@ document.fonts.ready.then(() => {
   document.documentElement.classList.add('ready');
   requestAnimationFrame(frame);
 });
-window.reverde = { goTo, SCENES, ST, device, studio, scam, get tiles() { return tiles; }, get cur() { return cur; }, get tl() { return tl; } };
+window.reverde = { goTo, SCENES, ST, device, studio, scam, renderer, world, cam, get tiles() { return tiles; }, get cur() { return cur; }, get tl() { return tl; } };
